@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "test(kono): name the warm-start tests' project folder with the shared encoder (#10226)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/8cfe0c672ac31c83ce3c976cce634150944ae45d"
+        },
+        {
+          "kind": "shipped",
           "tldr": "test(nextup): the next-step mesh tests write their fixtures where the reader looks (#10225",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/dfa4e9808bdb4b86ccbc30f5b0779e7c208dd77a"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(agora): a sitting that could not read the PR's own files withholds its verdict (GRIP#1",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/b969fa937d903bd4ed314e41d90095bde1136aa0"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "test(recall): keep the signing key's read-back tested on Windows (#10197)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/552055342551dc908ad85e295bf177678064eb7e"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "449 changes / 7 days",
+      "value": "450 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
