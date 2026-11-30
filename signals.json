@@ -4,6 +4,16 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(remember): /remember writes the real memory index on Windows, as UTF-8 with LF (GRIP#6",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/144fe8b321444ddf25c09a8c426ac03d30701376"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix(digest): the save digest reads the project's own MEMORY.md on Windows (GRIP#6821) (#10",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/13869ee7abd9cf9874d4ac6e1cab82ae5fedbc2c"
+        },
+        {
+          "kind": "shipped",
           "tldr": "test(kono): name the warm-start tests' project folder with the shared encoder (#10226)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/8cfe0c672ac31c83ce3c976cce634150944ae45d"
         },
@@ -31,22 +41,12 @@
           "kind": "shipped",
           "tldr": "fix(index): read the session index as UTF-8 in the splash and the merged save (#10220)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/2e333cf8b6a76dbb80b3de327fd22962f0aaf9ad"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(index): every reader picks the newest index entry by serialized_at (#10217)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/d7cecaa9dbf9e755f28f90675d670c566bf1795e"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(agora): a sitting that could not read the PR's own files withholds its verdict (GRIP#1",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/b969fa937d903bd4ed314e41d90095bde1136aa0"
         }
       ],
       "key": "stream"
     },
     {
-      "caption": "13 of 372 verdicts rest on a resolvable metric; the other 359 were graded from a sentinel that means no collector exists, and are NOT evidence. 874 hypotheses registered.",
+      "caption": "13 of 372 verdicts rest on a resolvable metric; the other 359 were graded from a sentinel that means no collector exists, and are NOT evidence. 875 hypotheses registered.",
       "key": "hypotheses",
       "label": "Hypotheses tested (grounded)",
       "value": "9 confirmed / 4 refuted",
