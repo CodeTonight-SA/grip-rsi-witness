@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(memory-lint): the memory linter reads the real memory index on Windows (GRIP#6821) (#1",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/533be06b0b5909725b029470fc0e73c9c7195337"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(remember): /remember writes the real memory index on Windows, as UTF-8 with LF (GRIP#6",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/144fe8b321444ddf25c09a8c426ac03d30701376"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "feat(pending): list expired questions; a reply never names two questions; plan() names the",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/50e1da8f7f4b8087b2474f18ff0613a5e7210256"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(index): read the session index as UTF-8 in the splash and the merged save (#10220)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/2e333cf8b6a76dbb80b3de327fd22962f0aaf9ad"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "430 changes / 7 days",
+      "value": "414 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
