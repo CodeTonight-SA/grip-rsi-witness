@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(pending): grip-pending ends quietly when its reader stops early (GRIP#10243) (#10244)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/bbde605aded3e9cf9b45f76598f625caa5d2b089"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(recall): the path-pattern comment's example names no user's home folder (#10242)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/c66ae6929495f2958702b7db0798b42bae55b20e"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(memory-lint): the memory linter reads the real memory index on Windows (GRIP#6821) (#1",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/533be06b0b5909725b029470fc0e73c9c7195337"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(remember): /remember writes the real memory index on Windows, as UTF-8 with LF (GRIP#6",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/144fe8b321444ddf25c09a8c426ac03d30701376"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "376 changes / 7 days",
+      "value": "374 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
@@ -95,7 +95,7 @@
           "name": "/productise"
         }
       ],
-      "tip": "R0: every claim needs specific evidence, a scope that matches it, and a stated falsifier — on any miss, qualify it or drop it."
+      "tip": "A green test that cannot fail is not a check: prove it goes red before you trust it passes."
     }
   ]
 }
