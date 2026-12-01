@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(stranger-check): reports name their checker; nested-fence anchor (GRIP#9935) (#10234)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/a18ca6da13270d620eb2a81f631f1bdefb3998da"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(memory-lint): the memory linter reads the real memory index on Windows (GRIP#6821) (#1",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/533be06b0b5909725b029470fc0e73c9c7195337"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(pending): old questions that share a ref get their own, and the operator is told once ",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/4488affa930cd156a46927e27eae569743ca3ecb"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(pending): list expired questions; a reply never names two questions; plan() names the",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/50e1da8f7f4b8087b2474f18ff0613a5e7210256"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "388 changes / 7 days",
+      "value": "385 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
