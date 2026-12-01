@@ -4,6 +4,26 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "test(pending): cover a three-way shared ref and a six-character common prefix (GRIP#10222)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/b4bf560019aa9a5bbd64bc0531dcd0a1b5fa0c9e"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix(pending): finish three AGORA follow-ups on the pending store (GRIP#10206, GRIP#10209, ",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/570cb4b62f3d7648b4a5bf875c093e0bd1a566fb"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "test: fix two tests that went stale while CI was paused (session-end sandbox, Argon judge ",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/7b6c01a75aaaba0870cfb6f8a77564380fd739c4"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "grip-channel: loopback bind, /qr and opt-in warning tested before the source goes public (",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/af0056498c9934e9483aac5425f21db2d6808996"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(stranger-check): reports name their checker; nested-fence anchor (GRIP#9935) (#10234)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/a18ca6da13270d620eb2a81f631f1bdefb3998da"
         },
@@ -21,26 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(digest): the save digest reads the project's own MEMORY.md on Windows (GRIP#6821) (#10",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/13869ee7abd9cf9874d4ac6e1cab82ae5fedbc2c"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "test(kono): name the warm-start tests' project folder with the shared encoder (#10226)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/8cfe0c672ac31c83ce3c976cce634150944ae45d"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "test(nextup): the next-step mesh tests write their fixtures where the reader looks (#10225",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/dfa4e9808bdb4b86ccbc30f5b0779e7c208dd77a"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(encoding): name UTF-8 on every subprocess text read in the contract modules (#10223)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/96805a9ef18e5ffc6af09172bdf5498c8e5cbf5e"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(pending): old questions that share a ref get their own, and the operator is told once ",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4488affa930cd156a46927e27eae569743ca3ecb"
         }
       ],
       "key": "stream"
