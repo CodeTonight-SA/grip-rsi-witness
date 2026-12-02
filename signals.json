@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "grip-channel: the PII filter warns once and retries an unreadable private list (#10250)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/7f7c55acba27eb6efa5022cd5c7cdf698f2fa8c3"
+        },
+        {
+          "kind": "shipped",
           "tldr": "grip-channel: the PII filter reads client names privately, and tests use fakes (#10245)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/1272d3921fa81d4a3c08e30fa2f5421a037c8aed"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "test: fix two tests that went stale while CI was paused (session-end sandbox, Argon judge ",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/7b6c01a75aaaba0870cfb6f8a77564380fd739c4"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "grip-channel: loopback bind, /qr and opt-in warning tested before the source goes public (",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/af0056498c9934e9483aac5425f21db2d6808996"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "314 changes / 7 days",
+      "value": "312 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
