@@ -4,6 +4,16 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "chore(runner-pool): GRIP gets six single-use runners, HAL keeps one (#10282)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/2b9a49e7ab04aa28f3fbb09301191afc83bc3fd8"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix(broly): Broly's long-term memory uses the real memory folder on Windows, as UTF-8 with",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/275727a76a2c2f5b171d06c7dbfc66024df26513"
+        },
+        {
+          "kind": "shipped",
           "tldr": "grip-channel: the Discord bot's code sits behind a public interface and private regions (#",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/1656885b9b0297d8c87a07e2b172dd2918ce822b"
         },
@@ -31,16 +41,6 @@
           "kind": "shipped",
           "tldr": "security(grip-explainers): override zod to ^4.6.6 (GRIP#762) (#10050)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/efdfffa890900adf912687dea2b6ace5b8d9bd6d"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "security(grip-web): bump vite to ^6.4.4, vitest to ^4.1.12 (#9815)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/a6cdddb5a70dd16551bcd38b6e3d7b50bb097674"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "security(jspace-probe): raise certifi, filelock and setuptools pins (#9818)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/5b92150644012fa748c1dbd87490b046ece1bb45"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "198 changes / 7 days",
+      "value": "199 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
