@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(agora-tick): finish the GRIP#10241 follow-ups on PR_NOT_READ holds (#10247)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/7918288cc95cb2bfcecc23fb8443c2b470e93758"
+        },
+        {
+          "kind": "shipped",
           "tldr": "grip-channel: the Discord bot's Guild data moves to a private config file (#10251)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/69d07f0afc16dc2e1ab18aa2c29bc1b186f3e89b"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "security(hal-mcp): patch hono, @hono/node-server, qs, fast-uri, body-parser, ip-address (1",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/df478696d66065a5a46d5b497e5e559f6ca4aa32"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "security(grip-mcp-desktop): patch hono/@hono-node-server/qs/follow-redirects/fast-uri/body",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/95bde5684d31af55e73893b07787406a0dd520e3"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "205 changes / 7 days",
+      "value": "206 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
