@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(json-utils): the shared JSON reader and writer name UTF-8 (#10299)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/505004147b4b6b4d941d29e8bd6b1696933fc01e"
+        },
+        {
+          "kind": "shipped",
           "tldr": "docs(owner-test): name autonomy in the authority summaries; close GRIP#10288 (#10294)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/5e2ae64de89201809815de13e1f9b7ba56ed0baa"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(broly): Broly's long-term memory uses the real memory folder on Windows, as UTF-8 with",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/275727a76a2c2f5b171d06c7dbfc66024df26513"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "grip-channel: the Discord bot's code sits behind a public interface and private regions (#",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/1656885b9b0297d8c87a07e2b172dd2918ce822b"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "186 changes / 7 days",
+      "value": "185 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
