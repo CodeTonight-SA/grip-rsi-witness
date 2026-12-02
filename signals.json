@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "security(grip-explainers): override zod to ^4.6.6 (GRIP#762) (#10050)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/efdfffa890900adf912687dea2b6ace5b8d9bd6d"
+        },
+        {
+          "kind": "shipped",
           "tldr": "security(grip-web): bump vite to ^6.4.4, vitest to ^4.1.12 (#9815)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/a6cdddb5a70dd16551bcd38b6e3d7b50bb097674"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "grip-channel: the PII filter reads client names privately, and tests use fakes (#10245)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/1272d3921fa81d4a3c08e30fa2f5421a037c8aed"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(agora): PR_NOT_READ loop guard, rerun cap, export-ignore detection (GRIP#10214) (#1024",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/64acf9c9dfcdcafcf7a06ece81b3ec5772427ad4"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "213 changes / 7 days",
+      "value": "212 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
