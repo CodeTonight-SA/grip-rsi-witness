@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "security(grip-mcp-web): patch hono, @hono/node-server, qs, fast-uri, body-parser, ip-addre",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/33bede72832dfbfb29a5671d795661c37c15d07e"
+        },
+        {
+          "kind": "shipped",
           "tldr": "security(grip-explainers): override zod to ^4.6.6 (GRIP#762) (#10050)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/efdfffa890900adf912687dea2b6ace5b8d9bd6d"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "grip-channel: the PII filter warns once and retries an unreadable private list (#10250)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/7f7c55acba27eb6efa5022cd5c7cdf698f2fa8c3"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "grip-channel: the PII filter reads client names privately, and tests use fakes (#10245)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/1272d3921fa81d4a3c08e30fa2f5421a037c8aed"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "212 changes / 7 days",
+      "value": "211 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
