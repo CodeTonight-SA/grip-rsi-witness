@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "security(grip-mcp-desktop): patch hono/@hono-node-server/qs/follow-redirects/fast-uri/body",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/95bde5684d31af55e73893b07787406a0dd520e3"
+        },
+        {
+          "kind": "shipped",
           "tldr": "test(pr-monitor): wait for every jev-hook call, not just the first (#10249)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/70a73441434e2cd90bc88079ca1c5b0d5e1dd8fe"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "test(pending): cover a three-way shared ref and a six-character common prefix (GRIP#10222)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/b4bf560019aa9a5bbd64bc0531dcd0a1b5fa0c9e"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(pending): finish three AGORA follow-ups on the pending store (GRIP#10206, GRIP#10209, ",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/570cb4b62f3d7648b4a5bf875c093e0bd1a566fb"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "220 changes / 7 days",
+      "value": "216 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
