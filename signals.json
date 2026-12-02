@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(compaction): the compaction readers find the real project folder on Windows (GRIP#6821",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/09f1678df512ca361f05bbc5ff326fcaa7e64e82"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(json-utils): the shared JSON reader and writer name UTF-8 (#10299)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/505004147b4b6b4d941d29e8bd6b1696933fc01e"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "chore(runner-pool): GRIP gets six single-use runners, HAL keeps one (#10282)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/2b9a49e7ab04aa28f3fbb09301191afc83bc3fd8"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(broly): Broly's long-term memory uses the real memory folder on Windows, as UTF-8 with",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/275727a76a2c2f5b171d06c7dbfc66024df26513"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "185 changes / 7 days",
+      "value": "181 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
