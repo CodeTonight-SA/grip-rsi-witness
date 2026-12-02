@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "grip-channel: the Discord bot's Guild data moves to a private config file (#10251)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/69d07f0afc16dc2e1ab18aa2c29bc1b186f3e89b"
+        },
+        {
+          "kind": "shipped",
           "tldr": "security(grip-mobile): pin node-forge to ^1.4.3 (8 HIGH Dependabot alerts) (#9819)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/ae0fae6801f7c87513eb66c007f4de1d0f91c948"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "security(grip-mcp-desktop): patch hono/@hono-node-server/qs/follow-redirects/fast-uri/body",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/95bde5684d31af55e73893b07787406a0dd520e3"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "test(pr-monitor): wait for every jev-hook call, not just the first (#10249)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/70a73441434e2cd90bc88079ca1c5b0d5e1dd8fe"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "210 changes / 7 days",
+      "value": "209 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
