@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(stack-dogfood): look for HAL's runtime as happi.md, the name HAL ships (#10305)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/af71eea7bc1f8b303af428402c26a103d4e61050"
+        },
+        {
+          "kind": "shipped",
           "tldr": "docs(bash-safety): git diff saved to a file under the RTK hook is not a patch (#10306)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/e266c5582812e3aa5a7cd60df3bcab30a3c18e82"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(owner-test): judge a merge-authority PR by its effect, never by its files (#10283)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/bffbd0eac5634db231a881e87c54d12da573595e"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "chore: drop the Discord bot's Guild data (V>>) (#10280)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/994fc613af453650b7570d13a6b16fca15ee4486"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "169 changes / 7 days",
+      "value": "164 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
