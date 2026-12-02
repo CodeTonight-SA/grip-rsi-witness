@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "test(pr-monitor): wait for every jev-hook call, not just the first (#10249)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/70a73441434e2cd90bc88079ca1c5b0d5e1dd8fe"
+        },
+        {
+          "kind": "shipped",
           "tldr": "grip-channel: the PII filter warns once and retries an unreadable private list (#10250)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/7f7c55acba27eb6efa5022cd5c7cdf698f2fa8c3"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(pending): finish three AGORA follow-ups on the pending store (GRIP#10206, GRIP#10209, ",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/570cb4b62f3d7648b4a5bf875c093e0bd1a566fb"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "test: fix two tests that went stale while CI was paused (session-end sandbox, Argon judge ",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/7b6c01a75aaaba0870cfb6f8a77564380fd739c4"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "300 changes / 7 days",
+      "value": "293 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
