@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(stack-dogfood): register GRASP with OpenCode by writing its config file (GRIP#10311) (",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4a00cf677e7ce8b93022455db2fa298258ac9954"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(reference-docs): write into the checkout the generator sits in (GRIP#10309) (#10347)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/23a8bc2fb8ae6d557e0b0ec6fc175180d40db7ec"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(json-utils): the JSON Lines reader keeps a record whose line starts with a byte-order ",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/dae5ce0101be000a94229ee4b7da9d07fe0cd916"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(compaction): the genome trend leaves out any line with no finite number (GRIP#10327) (",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/8d050f31b16c59f665f1d8d50c5419938783f098"
         }
       ],
       "key": "stream"
