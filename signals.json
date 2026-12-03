@@ -4,6 +4,16 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "security(grip-explainers): patch cross-spawn, ws and terser (Dependabot #878, #879, #880) ",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/1c1daec82a3955c13bcb8338522e320481af28e7"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "security(grip-web): patch ws to 8.23.1 (Dependabot #868) (#10317)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/fa11dba8cfc31fad506e2d122874db6a0669fa39"
+        },
+        {
+          "kind": "shipped",
           "tldr": "security(grip-apps): patch hono, @hono/node-server, qs, fast-uri, body-parser, ip-address,",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/60f62f4a792bdb6127b46022038a2e0cf4eedb33"
         },
@@ -31,16 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(json-utils): the shared JSON reader and writer name UTF-8 (#10299)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/505004147b4b6b4d941d29e8bd6b1696933fc01e"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "docs(owner-test): name autonomy in the authority summaries; close GRIP#10288 (#10294)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/5e2ae64de89201809815de13e1f9b7ba56ed0baa"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(broly): Broly's long-term memory counts each entry once, however many files hold it (G",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/0e0a9280ce1c7a5b3cdcd1a7c59fc97117d7f3c1"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "132 changes / 7 days",
+      "value": "134 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
