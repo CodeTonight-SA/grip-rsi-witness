@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(json-utils): the JSON Lines reader reads the records that share a line (GRIP#10334) (#",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/23b4a7c9d68123bc3a9744aca65c2ad1c32a7df0"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(hooks): the anti-drift hook reads the real project folder on Windows (GRIP#6821 part 8",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/6dc12142ab4128d8127bbeb8739bce671a8f2b2a"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "security(grip-mcp-desktop): patch cross-spawn (CRITICAL #874) and ws (HIGH #875); zod #743",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/94c301b8d7983cc2a80c914d62df2e6857bd90c7"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "security(grip-discord-voice): patch ws to 8.23.1 (Dependabot #882) (#10320)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/c493fd1ac8ce920202e1aa4d51767ce89cacf4eb"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "115 changes / 7 days",
+      "value": "112 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
