@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "test(json-utils): the caller's end-to-end test, the reviewer's falsifier and a comment (GR",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4965fe8c6783248a8f7c460f8cdad48ec0f1e608"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(hal): the memory engine's default folder stays inside HAL's home on Windows, and its w",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/deee0ac5ff773a71550f6f98caefe04161a33fad"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(json-utils): the shared JSON reader reads past a byte-order mark (#10328)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/8aeeed6c0a662b6f032cdb33df3735e608074a2b"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "security(grip-mcp-web): pin cross-spawn to ^7.1.0 (CRITICAL alert #876; zod #749 left open",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/793195edd72212af886b7aed8f01641bb04ec5d1"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "103 changes / 7 days",
+      "value": "99 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
