@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(json-utils): the JSON Lines reader keeps a record whose line starts with a byte-order ",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/dae5ce0101be000a94229ee4b7da9d07fe0cd916"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(compaction): the genome trend leaves out any line with no finite number (GRIP#10327) (",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/8d050f31b16c59f665f1d8d50c5419938783f098"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "security(hal-mcp): pin cross-spawn to ^7.1.0 (CRITICAL alert #877; zod #755 left open) (#1",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/4712530127043fc1553b59934e72d5d8bf2b82b5"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "security(grip-server): patch direct ws dependency to 8.23.1 (Dependabot #881) (#10318)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/7497370e8c65e7fdad8e850b24757c584c1f5782"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "137 changes / 7 days",
+      "value": "138 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
