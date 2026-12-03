@@ -4,6 +4,16 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(stack-dogfood): byte-exact config backups and UTF-8 JSON reads (GRIP#10355) (#10359)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4bebe6fc79058c9421d57151f17aabdb74fec029"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "chore(subspace): retire GRIP's leftover Subspace integration (GRIP#10312) (#10356)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4246b9a8c84bd82570e232ac1be40a4f220bb257"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(stack-dogfood): register GRASP with OpenCode by writing its config file (GRIP#10311) (",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/4a00cf677e7ce8b93022455db2fa298258ac9954"
         },
@@ -31,16 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(json-utils): the JSON Lines reader reads the records that share a line (GRIP#10334) (#",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/23b4a7c9d68123bc3a9744aca65c2ad1c32a7df0"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(hooks): the anti-drift hook reads the real project folder on Windows (GRIP#6821 part 8",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/6dc12142ab4128d8127bbeb8739bce671a8f2b2a"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(json-utils): the JSON Lines reader keeps a record whose line starts with a byte-order ",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/dae5ce0101be000a94229ee4b7da9d07fe0cd916"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "99 changes / 7 days",
+      "value": "100 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
