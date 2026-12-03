@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(measured-claim-gate): deny a count published by the command that runs the tests (GRIP#",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/46d7239520fc8c5227b071a7528d26b7f4460910"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(pr-monitor): hold a conflicting PR under its own name, not as a wait for AGORA (GRIP#8",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/78394d55752b19f0b13af3a1651606de602b09dc"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "test(json-utils): the caller's end-to-end test, the reviewer's falsifier and a comment (GR",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/4965fe8c6783248a8f7c460f8cdad48ec0f1e608"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(hal): the memory engine's default folder stays inside HAL's home on Windows, and its w",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/deee0ac5ff773a71550f6f98caefe04161a33fad"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "91 changes / 7 days",
+      "value": "92 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
