@@ -4,6 +4,31 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "security(grip-mcp-web): pin cross-spawn to ^7.1.0 (CRITICAL alert #876; zod #749 left open",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/793195edd72212af886b7aed8f01641bb04ec5d1"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "security(grip-mcp-desktop): patch cross-spawn (CRITICAL #874) and ws (HIGH #875); zod #743",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/94c301b8d7983cc2a80c914d62df2e6857bd90c7"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "security(grip-discord-voice): patch ws to 8.23.1 (Dependabot #882) (#10320)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/c493fd1ac8ce920202e1aa4d51767ce89cacf4eb"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "security(hal-mcp): pin cross-spawn to ^7.1.0 (CRITICAL alert #877; zod #755 left open) (#1",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4712530127043fc1553b59934e72d5d8bf2b82b5"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "security(grip-server): patch direct ws dependency to 8.23.1 (Dependabot #881) (#10318)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/7497370e8c65e7fdad8e850b24757c584c1f5782"
+        },
+        {
+          "kind": "shipped",
           "tldr": "security(grip-explainers): patch cross-spawn, ws and terser (Dependabot #878, #879, #880) ",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/1c1daec82a3955c13bcb8338522e320481af28e7"
         },
@@ -16,31 +41,6 @@
           "kind": "shipped",
           "tldr": "security(grip-apps): patch hono, @hono/node-server, qs, fast-uri, body-parser, ip-address,",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/60f62f4a792bdb6127b46022038a2e0cf4eedb33"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(stack-dogfood): look for HAL's runtime as happi.md, the name HAL ships (#10305)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/af71eea7bc1f8b303af428402c26a103d4e61050"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "docs(bash-safety): git diff saved to a file under the RTK hook is not a patch (#10306)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/e266c5582812e3aa5a7cd60df3bcab30a3c18e82"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(settings): remove the six machine-specific Subspace hooks from the shared settings (GR",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/9354d7922984506710c72a085eda36046d702dad"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(compaction): the compaction readers find the real project folder on Windows (GRIP#6821",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/09f1678df512ca361f05bbc5ff326fcaa7e64e82"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(json-utils): the shared JSON reader and writer name UTF-8 (#10299)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/505004147b4b6b4d941d29e8bd6b1696933fc01e"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "134 changes / 7 days",
+      "value": "139 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
