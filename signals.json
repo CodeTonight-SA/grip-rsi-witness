@@ -4,6 +4,16 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(reference-docs): write into the checkout the generator sits in (GRIP#10309) (#10347)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/23a8bc2fb8ae6d557e0b0ec6fc175180d40db7ec"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix(pr-monitor): stop a single-PR watch once someone else merges or closes the PR (GRIP#10",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/c10a97ada27b01c1a84eff767a1ce0ccb44f3e4a"
+        },
+        {
+          "kind": "shipped",
           "tldr": "test(json-utils): the caller's end-to-end test, the reviewer's falsifier and a comment (GR",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/4965fe8c6783248a8f7c460f8cdad48ec0f1e608"
         },
@@ -31,16 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(compaction): the genome trend leaves out any line with no finite number (GRIP#10327) (",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/8d050f31b16c59f665f1d8d50c5419938783f098"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(compaction): the state reader keeps its value past a damaged byte (GRIP#10301) (#10326",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/9da3be78e0c51c8e617b06f2b81ba312205d94cb"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(json-utils): the shared JSON reader reads past a byte-order mark (#10328)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/8aeeed6c0a662b6f032cdb33df3735e608074a2b"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "98 changes / 7 days",
+      "value": "100 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
