@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(pr-monitor): hold a conflicting PR under its own name, not as a wait for AGORA (GRIP#8",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/78394d55752b19f0b13af3a1651606de602b09dc"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(stack-dogfood): byte-exact config backups and UTF-8 JSON reads (GRIP#10355) (#10359)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/4bebe6fc79058c9421d57151f17aabdb74fec029"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(hal): the memory engine's default folder stays inside HAL's home on Windows, and its w",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/deee0ac5ff773a71550f6f98caefe04161a33fad"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(json-utils): the JSON Lines reader reads the records that share a line (GRIP#10334) (#",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/23b4a7c9d68123bc3a9744aca65c2ad1c32a7df0"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "90 changes / 7 days",
+      "value": "91 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
@@ -95,7 +95,7 @@
           "name": "/productise"
         }
       ],
-      "tip": "Declared input must reach the actor — an accepted flag nothing reads is a lie about influence."
+      "tip": "The shared tree is not canonical: resolve any decision-gating read against origin/main."
     }
   ]
 }
