@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "security(grip-apps): patch hono, @hono/node-server, qs, fast-uri, body-parser, ip-address,",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/60f62f4a792bdb6127b46022038a2e0cf4eedb33"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(stack-dogfood): look for HAL's runtime as happi.md, the name HAL ships (#10305)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/af71eea7bc1f8b303af428402c26a103d4e61050"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(broly): Broly's long-term memory counts each entry once, however many files hold it (G",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/0e0a9280ce1c7a5b3cdcd1a7c59fc97117d7f3c1"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(owner-test): judge a merge-authority PR by its effect, never by its files (#10283)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/bffbd0eac5634db231a881e87c54d12da573595e"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "131 changes / 7 days",
+      "value": "132 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
