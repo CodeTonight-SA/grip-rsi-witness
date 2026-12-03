@@ -4,6 +4,16 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(compaction): the state reader keeps its value past a damaged byte (GRIP#10301) (#10326",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/9da3be78e0c51c8e617b06f2b81ba312205d94cb"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix(json-utils): the shared JSON reader reads past a byte-order mark (#10328)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/8aeeed6c0a662b6f032cdb33df3735e608074a2b"
+        },
+        {
+          "kind": "shipped",
           "tldr": "security(grip-mcp-web): pin cross-spawn to ^7.1.0 (CRITICAL alert #876; zod #749 left open",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/793195edd72212af886b7aed8f01641bb04ec5d1"
         },
@@ -31,16 +41,6 @@
           "kind": "shipped",
           "tldr": "security(grip-explainers): patch cross-spawn, ws and terser (Dependabot #878, #879, #880) ",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/1c1daec82a3955c13bcb8338522e320481af28e7"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "security(grip-web): patch ws to 8.23.1 (Dependabot #868) (#10317)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/fa11dba8cfc31fad506e2d122874db6a0669fa39"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "security(grip-apps): patch hono, @hono/node-server, qs, fast-uri, body-parser, ip-address,",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/60f62f4a792bdb6127b46022038a2e0cf4eedb33"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "134 changes / 7 days",
+      "value": "136 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
