@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(compaction): the genome trend leaves out any line with no finite number (GRIP#10327) (",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/8d050f31b16c59f665f1d8d50c5419938783f098"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(compaction): the state reader keeps its value past a damaged byte (GRIP#10301) (#10326",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/9da3be78e0c51c8e617b06f2b81ba312205d94cb"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "security(grip-server): patch direct ws dependency to 8.23.1 (Dependabot #881) (#10318)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/7497370e8c65e7fdad8e850b24757c584c1f5782"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "security(grip-explainers): patch cross-spawn, ws and terser (Dependabot #878, #879, #880) ",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/1c1daec82a3955c13bcb8338522e320481af28e7"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "136 changes / 7 days",
+      "value": "137 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
