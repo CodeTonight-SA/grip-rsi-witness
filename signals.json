@@ -4,6 +4,16 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(tests): give the PR monitor's gone-check fixture line its own name (#10361)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/a79b6565bde1e3d36d34529d4fe7aa3f0a54dac9"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix(actions-runner): keep the tool cache where setup-python's builds find libpython (GRIP#",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/e28c30d16feaf9d79449ee3aef4001cac05e1576"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(measured-claim-gate): deny a count published by the command that runs the tests (GRIP#",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/46d7239520fc8c5227b071a7528d26b7f4460910"
         },
@@ -31,16 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(reference-docs): write into the checkout the generator sits in (GRIP#10309) (#10347)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/23a8bc2fb8ae6d557e0b0ec6fc175180d40db7ec"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(pr-monitor): stop a single-PR watch once someone else merges or closes the PR (GRIP#10",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/c10a97ada27b01c1a84eff767a1ce0ccb44f3e4a"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "test(json-utils): the caller's end-to-end test, the reviewer's falsifier and a comment (GR",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4965fe8c6783248a8f7c460f8cdad48ec0f1e608"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "91 changes / 7 days",
+      "value": "92 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
