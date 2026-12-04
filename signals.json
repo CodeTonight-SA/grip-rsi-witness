@@ -4,6 +4,16 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(stack-dogfood): the product's tests run without GitHub credentials, like the agent (#1",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/ff9049cb5fb5a03869ae63a1ca1af9b420544b60"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "feat(grip-tick): an idea list nobody picks for 7 days expires instead of nagging for ever ",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/dfda0ccd0374f7e33d3cadeb4f3c22ee2f7d5bfc"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(insights): a routed lesson is filed in the real project folder on Windows, as UTF-8 (G",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/a3a0a791ce8c91e543a6ba12166b79a65585b2d9"
         },
@@ -31,16 +41,6 @@
           "kind": "shipped",
           "tldr": "feat(mock-interview): a live, typed rehearsal dojo with checked answers (#10369)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/e79efaa351084da05c21540d0a20eeaf2ba7a87b"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(radar): watch RATS and SCITT list mail through gog, with a read-only agent to explain",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/0f0626e26f5ed98841713a8dac49cb0426715ed9"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(tests): give the PR monitor's gone-check fixture line its own name (#10361)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/a79b6565bde1e3d36d34529d4fe7aa3f0a54dac9"
         }
       ],
       "key": "stream"
