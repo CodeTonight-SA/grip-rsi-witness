@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(context-miner): the miner reads the project's real transcript folder on Windows (GRIP#",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/51b36f82c18c0962d0594aa7ca9ade7103f9015b"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(nightly): unified all-harness updater — nightly 02:00 fleet refresh (#10418)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/0fc88627d18c1f441ccb32373371b020d8f3a0ff"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "feat(grip-tick): an idea list nobody picks for 7 days expires instead of nagging for ever ",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/dfda0ccd0374f7e33d3cadeb4f3c22ee2f7d5bfc"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(insights): a routed lesson is filed in the real project folder on Windows, as UTF-8 (G",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/a3a0a791ce8c91e543a6ba12166b79a65585b2d9"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "77 changes / 7 days",
+      "value": "78 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
