@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(ultraideate): keep every speaker's raw reply, isolate one crash, and never fake a save",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/a55d278b135f155a2a890b7a8b308fbadf3efea9"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(ultraideate): save every idea and its topic before CONVERGE can lose them (#10417)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/757f063c155b407abe48a15d14110bb9b2602c55"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(ultraideate): no idea list leaves unannounced, and no round's ideas are deleted (#1041",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/34f2e4948a1cbc66b07f7f07fabbd207edfec92f"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(stack-dogfood): the product's tests run without GitHub credentials, like the agent (#1",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/ff9049cb5fb5a03869ae63a1ca1af9b420544b60"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "79 changes / 7 days",
+      "value": "80 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
