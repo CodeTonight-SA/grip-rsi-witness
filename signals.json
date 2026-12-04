@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(ultraideate): GRIP records its own picks and outcomes, so no false 'waits for your pi",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/1ef4ab5921328ed61bb7122e542507fb93d8a2f2"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(ultraideate): idea-list messages say what the ideas are, from a round card (#10377)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/e7d1508e942c76b00c4a818af9d73abcfd67addb"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(measured-claim-gate): deny a count published by the command that runs the tests (GRIP#",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/46d7239520fc8c5227b071a7528d26b7f4460910"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(pr-monitor): hold a conflicting PR under its own name, not as a wait for AGORA (GRIP#8",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/78394d55752b19f0b13af3a1651606de602b09dc"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "94 changes / 7 days",
+      "value": "95 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
