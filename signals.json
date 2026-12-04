@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(ultraideate): idea-list messages say what the ideas are, from a round card (#10377)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/e7d1508e942c76b00c4a818af9d73abcfd67addb"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(stack-dogfood): the night leak check judges the change, not the whole file (#10375)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/e63d8f407d608248ce4055c70646668e2b86ea4e"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(pr-monitor): hold a conflicting PR under its own name, not as a wait for AGORA (GRIP#8",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/78394d55752b19f0b13af3a1651606de602b09dc"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(stack-dogfood): byte-exact config backups and UTF-8 JSON reads (GRIP#10355) (#10359)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4bebe6fc79058c9421d57151f17aabdb74fec029"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "93 changes / 7 days",
+      "value": "94 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
