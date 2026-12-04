@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(mock-interview): a live, typed rehearsal dojo with checked answers (#10369)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/e79efaa351084da05c21540d0a20eeaf2ba7a87b"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(radar): watch RATS and SCITT list mail through gog, with a read-only agent to explain",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/0f0626e26f5ed98841713a8dac49cb0426715ed9"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "chore(subspace): retire GRIP's leftover Subspace integration (GRIP#10312) (#10356)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/4246b9a8c84bd82570e232ac1be40a4f220bb257"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(stack-dogfood): register GRASP with OpenCode by writing its config file (GRIP#10311) (",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4a00cf677e7ce8b93022455db2fa298258ac9954"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "91 changes / 7 days",
+      "value": "92 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
@@ -70,6 +70,10 @@
       "key": "dojo",
       "mesh": "grip-session-mesh over Tailscale · HAPPIverse public constellation — newest commands surface here on every autonomous refresh.",
       "newest": [
+        {
+          "desc": "Rehearses an interview or meeting live and typed, one question at a time",
+          "name": "/mock-interview"
+        },
         {
           "desc": "Shows one up-to-date picture of GRIP in one command: sessions, memory, canonical",
           "name": "/mental-model"
@@ -89,10 +93,6 @@
         {
           "desc": "Turns a passage or a concept into its simplest faithful explanation: one plain l",
           "name": "/simple"
-        },
-        {
-          "desc": "Shapes something GRIP built into a candidate product that a stranger could pick ",
-          "name": "/productise"
         }
       ],
       "tip": "The shared tree is not canonical: resolve any decision-gating read against origin/main."
