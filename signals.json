@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(idea-lists): review follow-ups -- CI runs the new tests, cards fail closed, reasons sa",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/ebc11ef0a69ac529b15d0ea3a02f6177db35606d"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(ultraideate): GRIP records its own picks and outcomes, so no false 'waits for your pi",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/1ef4ab5921328ed61bb7122e542507fb93d8a2f2"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(actions-runner): keep the tool cache where setup-python's builds find libpython (GRIP#",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/e28c30d16feaf9d79449ee3aef4001cac05e1576"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(measured-claim-gate): deny a count published by the command that runs the tests (GRIP#",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/46d7239520fc8c5227b071a7528d26b7f4460910"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "95 changes / 7 days",
+      "value": "96 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
