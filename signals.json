@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(radar): watch RATS and SCITT list mail through gog, with a read-only agent to explain",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/0f0626e26f5ed98841713a8dac49cb0426715ed9"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(tests): give the PR monitor's gone-check fixture line its own name (#10361)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/a79b6565bde1e3d36d34529d4fe7aa3f0a54dac9"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(stack-dogfood): register GRASP with OpenCode by writing its config file (GRIP#10311) (",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/4a00cf677e7ce8b93022455db2fa298258ac9954"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(reference-docs): write into the checkout the generator sits in (GRIP#10309) (#10347)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/23a8bc2fb8ae6d557e0b0ec6fc175180d40db7ec"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "91 changes / 7 days",
+      "value": "92 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
