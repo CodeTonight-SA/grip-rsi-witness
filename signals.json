@@ -46,7 +46,7 @@
       "key": "stream"
     },
     {
-      "caption": "13 of 385 verdicts rest on a resolvable metric; the other 372 were graded from a sentinel that means no collector exists, and are NOT evidence. 890 hypotheses registered.",
+      "caption": "13 of 385 verdicts rest on a resolvable metric; the other 372 were graded from a sentinel that means no collector exists, and are NOT evidence. 891 hypotheses registered.",
       "key": "hypotheses",
       "label": "Hypotheses tested (grounded)",
       "value": "9 confirmed / 4 refuted",
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "81 changes / 7 days",
+      "value": "79 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
