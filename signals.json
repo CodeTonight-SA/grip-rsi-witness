@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(stack-dogfood): the night leak check judges the change, not the whole file (#10375)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/e63d8f407d608248ce4055c70646668e2b86ea4e"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(mock-interview): a live, typed rehearsal dojo with checked answers (#10369)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/e79efaa351084da05c21540d0a20eeaf2ba7a87b"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(stack-dogfood): byte-exact config backups and UTF-8 JSON reads (GRIP#10355) (#10359)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/4bebe6fc79058c9421d57151f17aabdb74fec029"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "chore(subspace): retire GRIP's leftover Subspace integration (GRIP#10312) (#10356)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4246b9a8c84bd82570e232ac1be40a4f220bb257"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "92 changes / 7 days",
+      "value": "93 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
