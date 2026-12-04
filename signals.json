@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(context-delta): the /save delta hashes the real project MEMORY.md on Windows, and its ",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/fa3981e47b3e4cf36c99a7a6821590dbfe0cafc2"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(continuation): the continuation prompt reads the real project MEMORY.md on Windows, as",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/7bdd901f45ccb5d00b4d1b5dcbe36bde84cdafde"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(idea-lists): review follow-ups -- CI runs the new tests, cards fail closed, reasons sa",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/ebc11ef0a69ac529b15d0ea3a02f6177db35606d"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(ultraideate): GRIP records its own picks and outcomes, so no false 'waits for your pi",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/1ef4ab5921328ed61bb7122e542507fb93d8a2f2"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "75 changes / 7 days",
+      "value": "76 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
