@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(main-watch): check every commit on main against the merge rules (GRIP#10405) (#10406)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/19625061dae21c0960bf3371e2ed130b797d2a04"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(ultraideate): no idea list leaves unannounced, and no round's ideas are deleted (#1041",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/34f2e4948a1cbc66b07f7f07fabbd207edfec92f"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "feat(ultraideate): idea-list messages say what the ideas are, from a round card (#10377)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/e7d1508e942c76b00c4a818af9d73abcfd67addb"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(stack-dogfood): the night leak check judges the change, not the whole file (#10375)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/e63d8f407d608248ce4055c70646668e2b86ea4e"
         }
       ],
       "key": "stream"
