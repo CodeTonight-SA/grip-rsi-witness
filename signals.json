@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(backup): the vault proves its signature checker on every run, and keeps the power it n",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/eebf1e02be57b259e06b4255947bf2106c1a048f"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(backup): a vault on the server that a break-in short of root cannot wipe (#10490)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/3c1a169b38feff0a4be15cd7bbf57a44181b629f"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(memory): a full index archives the pointers it can best do without and loses none (#10",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/7fce26d0d3e99d3cc43a27436f284974ee4b49de"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(ultraideate): keep every speaker's raw reply, isolate one crash, and never fake a save",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/a55d278b135f155a2a890b7a8b308fbadf3efea9"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "87 changes / 7 days",
+      "value": "88 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
