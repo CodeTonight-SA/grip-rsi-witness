@@ -4,6 +4,31 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "security(grip-mcp-web): bump zod from ^3.23.8 to ^4.6.6 (Dependabot #749, MAJOR) (#10396)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/b9d7ef7060e9e5fabf2ae77c8d8201391c622bd3"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "security(grip-channel): patch 30 of 32 alerts (hono, undici, vite, ws, cross-spawn and mor",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/39353c28634c74c32f6f8fec36d5567c598b60f7"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix(grip-mcp-desktop): bump zod from ^3.25.0 to ^4.6.6 (Dependabot #743) (#10392)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/e4568ad6c59969061bf79cb2a5cace8b648f0aa6"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "security(hal-mcp): MAJOR BUMP -- zod ^3.23.8 to ^4.6.6 (Dependabot #755) (#10391)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/68586e955934f37b2d5b2657c0ef210c936906b8"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "security(twitter): MAJOR BUMP -- zod ^3.25.0 to ^4.6.6 (GRIP#761) (#10049)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/06b768d88f2f5cb536b60d0145e1f2361591349f"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(memory): a full index archives the pointers it can best do without and loses none (#10",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/7fce26d0d3e99d3cc43a27436f284974ee4b49de"
         },
@@ -16,31 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(ultraideate): save every idea and its topic before CONVERGE can lose them (#10417)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/757f063c155b407abe48a15d14110bb9b2602c55"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(context-miner): the miner reads the project's real transcript folder on Windows (GRIP#",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/51b36f82c18c0962d0594aa7ca9ade7103f9015b"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(nightly): unified all-harness updater — nightly 02:00 fleet refresh (#10418)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/0fc88627d18c1f441ccb32373371b020d8f3a0ff"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(context-delta): the /save delta hashes the real project MEMORY.md on Windows, and its ",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/fa3981e47b3e4cf36c99a7a6821590dbfe0cafc2"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(continuation): the continuation prompt reads the real project MEMORY.md on Windows, as",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/7bdd901f45ccb5d00b4d1b5dcbe36bde84cdafde"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(main-watch): check every commit on main against the merge rules (GRIP#10405) (#10406)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/19625061dae21c0960bf3371e2ed130b797d2a04"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "81 changes / 7 days",
+      "value": "86 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
