@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(backup): a vault on the server that a break-in short of root cannot wipe (#10490)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/3c1a169b38feff0a4be15cd7bbf57a44181b629f"
+        },
+        {
+          "kind": "shipped",
           "tldr": "security(grip-mcp-web): bump zod from ^3.23.8 to ^4.6.6 (Dependabot #749, MAJOR) (#10396)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/b9d7ef7060e9e5fabf2ae77c8d8201391c622bd3"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(ultraideate): keep every speaker's raw reply, isolate one crash, and never fake a save",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/a55d278b135f155a2a890b7a8b308fbadf3efea9"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(ultraideate): save every idea and its topic before CONVERGE can lose them (#10417)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/757f063c155b407abe48a15d14110bb9b2602c55"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "86 changes / 7 days",
+      "value": "87 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
