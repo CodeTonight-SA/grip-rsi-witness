@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(judgement-eval): the corpus builder reads the install's real memory folder on Windows ",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/ad5cb8594c34ca041487121a9364334ff38468e1"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(history-search): the chat-history search reads the project's real transcripts on Windo",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/90a4de6967f940361b5d48cde1064df01ed6de74"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(backup): erase refuses names restic stores escaped, keep_days takes whole days (#10509",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/dbfa58cec0b84346a55a132ce38db8e0a7621d5c"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(backup): off-machine backup on restic, proved, kept 30 days with the vault, and erase",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/5d6aaab24b6fa17f55950a273c4653de1aecd6e4"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "95 changes / 7 days",
+      "value": "96 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
