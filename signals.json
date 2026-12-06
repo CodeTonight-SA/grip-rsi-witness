@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "security(jspace-gridlm-probe): filelock 4.2.1 to 4.3.0 (Dependabot #886 to #915) (#10498)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/a28887de40abfdf04191a71072b45eb6c18d9fe8"
+        },
+        {
+          "kind": "shipped",
           "tldr": "test(paths): one shared helper for the GRIP#6821 tests' module loading and folder names (#",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/d4027bfd924e86b0bcdd6102f16c7f766ff7aafd"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "security(grip-mcp-web): bump zod from ^3.23.8 to ^4.6.6 (Dependabot #749, MAJOR) (#10396)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/b9d7ef7060e9e5fabf2ae77c8d8201391c622bd3"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "security(grip-channel): patch 30 of 32 alerts (hono, undici, vite, ws, cross-spawn and mor",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/39353c28634c74c32f6f8fec36d5567c598b60f7"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "92 changes / 7 days",
+      "value": "93 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
