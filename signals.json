@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(voice): /talk, a spoken conversation with the audio kept on the Mac (#10513)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/bded8bfc2e97a928674b10d3267219ef9ed68426"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(registry): the session registry uses the install that CLAUDE_DIR names (GRIP#6821 part",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/5f43a3dea14fe0dfe27bd2b9eb282054c998ee87"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(backup): the vault proves its signature checker on every run, and keeps the power it n",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/eebf1e02be57b259e06b4255947bf2106c1a048f"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(backup): a vault on the server that a break-in short of root cannot wipe (#10490)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/3c1a169b38feff0a4be15cd7bbf57a44181b629f"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "94 changes / 7 days",
+      "value": "95 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
@@ -70,6 +70,10 @@
       "key": "dojo",
       "mesh": "grip-session-mesh over Tailscale · HAPPIverse public constellation — newest commands surface here on every autonomous refresh.",
       "newest": [
+        {
+          "desc": "Holds a spoken conversation between the operator and the live GRIP session with ",
+          "name": "/talk"
+        },
         {
           "desc": "Unified one-shot update of EVERY AI harness on this machine (Claude Code, Codex,",
           "name": "/nightly-harness-updater"
@@ -89,10 +93,6 @@
         {
           "desc": "Shows where the operator's Apple Find My devices and items are, whether they are",
           "name": "/find-my"
-        },
-        {
-          "desc": "Runs a whole brainstorm in one command, with the operator deciding at every gate",
-          "name": "/brainstorm"
         }
       ],
       "tip": "verify-canonical: trust origin/main + the live endpoint + an e2e probe — never a status label."
