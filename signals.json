@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(history-search): the chat-history search reads the project's real transcripts on Windo",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/90a4de6967f940361b5d48cde1064df01ed6de74"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(ultraclear): name each project's checkpoint files as Claude Code names its folder (#10",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/ee875c433ab0c699434373f8c7c5b0b64c52d619"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "feat(backup): off-machine backup on restic, proved, kept 30 days with the vault, and erase",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/5d6aaab24b6fa17f55950a273c4653de1aecd6e4"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(backup): an unreadable capability line counts as power held, never a crash (#10502)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/c10990ce62843af9f1a1f01860c87fe8f42888ed"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "94 changes / 7 days",
+      "value": "95 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
