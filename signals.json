@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(backup): off-machine backup on restic, proved, kept 30 days with the vault, and erase",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/5d6aaab24b6fa17f55950a273c4653de1aecd6e4"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(backup): an unreadable capability line counts as power held, never a crash (#10502)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/c10990ce62843af9f1a1f01860c87fe8f42888ed"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "security(hal-mcp): MAJOR BUMP -- zod ^3.23.8 to ^4.6.6 (Dependabot #755) (#10391)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/68586e955934f37b2d5b2657c0ef210c936906b8"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "security(twitter): MAJOR BUMP -- zod ^3.25.0 to ^4.6.6 (GRIP#761) (#10049)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/06b768d88f2f5cb536b60d0145e1f2361591349f"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "89 changes / 7 days",
+      "value": "90 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
