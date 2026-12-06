@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(mine-patterns): the pattern miner picks the install's own memory folder on Windows (GR",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/5334601f0694e1159ecd27f3db6093c38cf9a9ba"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(judgement-eval): the corpus builder reads the install's real memory folder on Windows ",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/ad5cb8594c34ca041487121a9364334ff38468e1"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "test(paths): one shared helper for the GRIP#6821 tests' module loading and folder names (#",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/d4027bfd924e86b0bcdd6102f16c7f766ff7aafd"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(backup): erase refuses names restic stores escaped, keep_days takes whole days (#10509",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/dbfa58cec0b84346a55a132ce38db8e0a7621d5c"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "96 changes / 7 days",
+      "value": "97 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
