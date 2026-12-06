@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(backup): erase refuses names restic stores escaped, keep_days takes whole days (#10509",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/dbfa58cec0b84346a55a132ce38db8e0a7621d5c"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(backup): off-machine backup on restic, proved, kept 30 days with the vault, and erase",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/5d6aaab24b6fa17f55950a273c4653de1aecd6e4"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(grip-mcp-desktop): bump zod from ^3.25.0 to ^4.6.6 (Dependabot #743) (#10392)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/e4568ad6c59969061bf79cb2a5cace8b648f0aa6"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "security(hal-mcp): MAJOR BUMP -- zod ^3.23.8 to ^4.6.6 (Dependabot #755) (#10391)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/68586e955934f37b2d5b2657c0ef210c936906b8"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "90 changes / 7 days",
+      "value": "91 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
