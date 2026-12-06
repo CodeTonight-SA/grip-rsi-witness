@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "test(paths): one shared helper for the GRIP#6821 tests' module loading and folder names (#",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/d4027bfd924e86b0bcdd6102f16c7f766ff7aafd"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(backup): erase refuses names restic stores escaped, keep_days takes whole days (#10509",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/dbfa58cec0b84346a55a132ce38db8e0a7621d5c"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "security(grip-channel): patch 30 of 32 alerts (hono, undici, vite, ws, cross-spawn and mor",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/39353c28634c74c32f6f8fec36d5567c598b60f7"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(grip-mcp-desktop): bump zod from ^3.25.0 to ^4.6.6 (Dependabot #743) (#10392)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/e4568ad6c59969061bf79cb2a5cace8b648f0aa6"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "91 changes / 7 days",
+      "value": "92 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
