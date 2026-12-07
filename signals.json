@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(greeting): the session greeting finds the working folder's memory index on Windows (GR",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/2f33a2aad3fe91a8b5ce42090a36c02baa81e641"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(closeout): the close-out finds the working folder's open items on Windows (GRIP#6821 p",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/177be81021a18a046bc7c947bb7c5f5b6d14c793"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(ultraclear): name each project's checkpoint files as Claude Code names its folder (#10",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/ee875c433ab0c699434373f8c7c5b0b64c52d619"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(voice): /talk, a spoken conversation with the audio kept on the Mac (#10513)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/bded8bfc2e97a928674b10d3267219ef9ed68426"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "99 changes / 7 days",
+      "value": "100 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
