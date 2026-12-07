@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(doctor): the doctor grades the install's own memory index on Windows (GRIP#6821 part 1",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/9d547e4700041d61736c9ae233840d96bb60db20"
+        },
+        {
+          "kind": "shipped",
           "tldr": "security(grip-channel): zod 3.25.76 to 4.x, a major bump (Dependabot #734, #735) (#10518)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/2f4386d0c811859243db6a00d1d303824a5a9d7e"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(registry): the session registry uses the install that CLAUDE_DIR names (GRIP#6821 part",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/5f43a3dea14fe0dfe27bd2b9eb282054c998ee87"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "security(jspace-gridlm-probe): filelock 4.2.1 to 4.3.0 (Dependabot #886 to #915) (#10498)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/a28887de40abfdf04191a71072b45eb6c18d9fe8"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "98 changes / 7 days",
+      "value": "99 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
