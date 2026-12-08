@@ -4,6 +4,21 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(context-gate): the memory index exemption takes a Windows path (GRIP#6821 part 27) (#1",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/640cabe0e6cf38cca45eb32ccabf49816d2ba662"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix(context-gate): a soft checkpoint says what happened and starts nothing (GRIP#6821 part",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/8517c327e889ab9abf17a71a92b145024380efb4"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix(context-gate): a state file that cannot be read or replaced no longer stops the tool c",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/35210187f1868c37945c531c5072862bb0fc4964"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(context-orchestrator): the critical path's three spawns run on Windows, the slow two o",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/6607a11935896edc9117c9b9416e43dc62c6ec31"
         },
@@ -26,21 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(closeout): the close-out finds the working folder's open items on Windows (GRIP#6821 p",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/177be81021a18a046bc7c947bb7c5f5b6d14c793"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(doctor): the doctor grades the install's own memory index on Windows (GRIP#6821 part 1",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/9d547e4700041d61736c9ae233840d96bb60db20"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "security(grip-channel): zod 3.25.76 to 4.x, a major bump (Dependabot #734, #735) (#10518)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/2f4386d0c811859243db6a00d1d303824a5a9d7e"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(mine-patterns): the pattern miner picks the install's own memory folder on Windows (GR",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/5334601f0694e1159ecd27f3db6093c38cf9a9ba"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "102 changes / 7 days",
+      "value": "99 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
