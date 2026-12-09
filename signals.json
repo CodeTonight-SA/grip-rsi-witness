@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(scripts): the URL backfill and the KONO trial find the install's memory folder (GRIP#6",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/bb10e88f6fbdd836ae033bfd28fafbc509d57e90"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(context-head): a refused replace or read of the memory chain's pointer is tried again ",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/e3c3c2cc781597813729ac4bd221ed159e442020"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(path-encoding): the working folder's project is named from its real path (GRIP#6821 pa",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/a1e529df4e74d7533bbf8b44cc42f959aa915df5"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(stash): the stash skill finds the working folder's sessions on Windows (GRIP#6821 part",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/fa9998a70b5b1274abf67d8bb30046fba0a48e2a"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "86 changes / 7 days",
+      "value": "87 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
