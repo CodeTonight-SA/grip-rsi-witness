@@ -4,6 +4,16 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "docs(kern): trim both CLAUDE.md files, rebuilt on today's text (GRIP#8599 superseded) (#10",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/e7e7ed83bc74293beb23e26881ea7e41890878f6"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix(harness-ledger): a read of a harness ledger that Windows refuses beside a writer is tr",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/511bc0b5c1fd8dce27d16e93b9532ca6bf3ba321"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(scripts): the URL backfill and the KONO trial find the install's memory folder (GRIP#6",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/bb10e88f6fbdd836ae033bfd28fafbc509d57e90"
         },
@@ -31,16 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(context-gate): a state file that cannot be read or replaced no longer stops the tool c",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/35210187f1868c37945c531c5072862bb0fc4964"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(context-orchestrator): the critical path's three spawns run on Windows, the slow two o",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/6607a11935896edc9117c9b9416e43dc62c6ec31"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(path-encoding): the working folder's project is named from its real path (GRIP#6821 pa",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/a1e529df4e74d7533bbf8b44cc42f959aa915df5"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "79 changes / 7 days",
+      "value": "81 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
