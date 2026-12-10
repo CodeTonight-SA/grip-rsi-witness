@@ -158,6 +158,7 @@
   <section class="activity" id="activity">
     <div class="shead"><span class="dot"></span><span class="lbl">LIVE</span><span class="cnt">0 in flight</span></div>
     <div class="tower" id="tower">
+      <a class="wip-item shipped" data-key="https://github.com/CodeTonight-SA/GRIP/commit/939ba173d320644e160edec80b6d20654dc75f9b" href="https://github.com/CodeTonight-SA/GRIP/commit/939ba173d320644e160edec80b6d20654dc75f9b" target="_blank" rel="noopener"><span class="k">shipped</span><span class="txt">fix(recall): fold MEMORY pointer hook text into indexed bodies; fall back on refresh failu</span></a>
       <a class="wip-item shipped" data-key="https://github.com/CodeTonight-SA/GRIP/commit/172bc15bdad5d2d0b17771d9732f70ea67f1f1ed" href="https://github.com/CodeTonight-SA/GRIP/commit/172bc15bdad5d2d0b17771d9732f70ea67f1f1ed" target="_blank" rel="noopener"><span class="k">shipped</span><span class="txt">fix(harness): the harness commands print and read UTF-8 whatever the code page is (GRIP#68</span></a>
       <a class="wip-item shipped" data-key="https://github.com/CodeTonight-SA/GRIP/commit/9b0a3e857d867aa83e8dce074e51491b278f2296" href="https://github.com/CodeTonight-SA/GRIP/commit/9b0a3e857d867aa83e8dce074e51491b278f2296" target="_blank" rel="noopener"><span class="k">shipped</span><span class="txt">fix(harness): a release read is tried again and the validation adjustments keep every row </span></a>
       <a class="wip-item shipped" data-key="https://github.com/CodeTonight-SA/GRIP/commit/e7e7ed83bc74293beb23e26881ea7e41890878f6" href="https://github.com/CodeTonight-SA/GRIP/commit/e7e7ed83bc74293beb23e26881ea7e41890878f6" target="_blank" rel="noopener"><span class="k">shipped</span><span class="txt">docs(kern): trim both CLAUDE.md files, rebuilt on today&#x27;s text (GRIP#8599 superseded) (#10</span></a>
@@ -165,7 +166,6 @@
       <a class="wip-item shipped" data-key="https://github.com/CodeTonight-SA/GRIP/commit/bb10e88f6fbdd836ae033bfd28fafbc509d57e90" href="https://github.com/CodeTonight-SA/GRIP/commit/bb10e88f6fbdd836ae033bfd28fafbc509d57e90" target="_blank" rel="noopener"><span class="k">shipped</span><span class="txt">fix(scripts): the URL backfill and the KONO trial find the install&#x27;s memory folder (GRIP#6</span></a>
       <a class="wip-item shipped" data-key="https://github.com/CodeTonight-SA/GRIP/commit/e3c3c2cc781597813729ac4bd221ed159e442020" href="https://github.com/CodeTonight-SA/GRIP/commit/e3c3c2cc781597813729ac4bd221ed159e442020" target="_blank" rel="noopener"><span class="k">shipped</span><span class="txt">fix(context-head): a refused replace or read of the memory chain&#x27;s pointer is tried again </span></a>
       <a class="wip-item shipped" data-key="https://github.com/CodeTonight-SA/GRIP/commit/d9b5302b4f563600d0a4666225990bdac0df6edd" href="https://github.com/CodeTonight-SA/GRIP/commit/d9b5302b4f563600d0a4666225990bdac0df6edd" target="_blank" rel="noopener"><span class="k">shipped</span><span class="txt">fix(atomic-write): a replace that Windows refuses for an open file is tried again (GRIP#68</span></a>
-      <a class="wip-item shipped" data-key="https://github.com/CodeTonight-SA/GRIP/commit/640cabe0e6cf38cca45eb32ccabf49816d2ba662" href="https://github.com/CodeTonight-SA/GRIP/commit/640cabe0e6cf38cca45eb32ccabf49816d2ba662" target="_blank" rel="noopener"><span class="k">shipped</span><span class="txt">fix(context-gate): the memory index exemption takes a Windows path (GRIP#6821 part 27) (#1</span></a>
     </div>
   </section>
   <main class="wrap">
@@ -179,12 +179,12 @@
     <div class="card">
       <div class="label">Hypotheses tested (grounded)</div>
       <div class="value">9 confirmed / 4 refuted</div>
-      <div class="caption">13 of 385 verdicts rest on a resolvable metric; the other 372 were graded from a sentinel that means no collector exists, and are NOT evidence. 893 hypotheses registered.</div>
+      <div class="caption">13 of 386 verdicts rest on a resolvable metric; the other 373 were graded from a sentinel that means no collector exists, and are NOT evidence. 894 hypotheses registered.</div>
       <div class="verify"><span class="vk">verify</span> <code>python lib/hypothesis_engine.py status</code></div>
     </div>
     <div class="card">
       <div class="label">Shipping velocity</div>
-      <div class="value">64 changes / 7 days</div>
+      <div class="value">65 changes / 7 days</div>
       <div class="caption">commits merged to main in the last week, not counting the bot&#x27;s automatic changelog entries</div>
       <div class="verify"><span class="vk">verify</span> <code>git log --oneline --since=&#x27;7 days ago&#x27; origin/main | grep -vc &#x27;chore(changelog): update for PR&#x27;</code></div>
     </div>
