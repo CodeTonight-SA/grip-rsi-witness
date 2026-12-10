@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(harness): a release read is tried again and the validation adjustments keep every row ",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/9b0a3e857d867aa83e8dce074e51491b278f2296"
+        },
+        {
+          "kind": "shipped",
           "tldr": "docs(kern): trim both CLAUDE.md files, rebuilt on today's text (GRIP#8599 superseded) (#10",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/e7e7ed83bc74293beb23e26881ea7e41890878f6"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(context-gate): a soft checkpoint says what happened and starts nothing (GRIP#6821 part",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/8517c327e889ab9abf17a71a92b145024380efb4"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(context-gate): a state file that cannot be read or replaced no longer stops the tool c",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/35210187f1868c37945c531c5072862bb0fc4964"
         }
       ],
       "key": "stream"
