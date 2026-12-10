@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(hooks): the style banner points at the preset instead of repeating it (#10565)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/5cce3769f22d73a2b4c5f4aaad7e328da56409b4"
+        },
+        {
+          "kind": "shipped",
           "tldr": "docs(kern): deeper verbatim cuts to both CLAUDE.md files, approved by V>> on 2026-12-10 (#",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/141556439dd74ad090480ca7d9d038a0ef465489"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "docs(kern): trim both CLAUDE.md files, rebuilt on today's text (GRIP#8599 superseded) (#10",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/e7e7ed83bc74293beb23e26881ea7e41890878f6"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(harness-ledger): a read of a harness ledger that Windows refuses beside a writer is tr",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/511bc0b5c1fd8dce27d16e93b9532ca6bf3ba321"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "61 changes / 7 days",
+      "value": "62 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
