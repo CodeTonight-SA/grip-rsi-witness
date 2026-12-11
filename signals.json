@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(context-gate): measure against the window Claude Code 2.1.345 reports; sign in with c",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/85aff96335a3fe1a9834887b29b2fafdba60f1d2"
+        },
+        {
+          "kind": "shipped",
           "tldr": "docs(side-note): say when a claim is not material (#10626)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/e5a7253c6d056b3c7964449b3c7a2e678aefe5cf"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "feat(side-note): verify side-agent notes claim by claim and measure how often they hold (#",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/60d5b791e5ad2fc5e2399ee4568fae888eeceb5a"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(lexicon): the behaviour detent probes any candidate text against its bank (#10588)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/679ebadd4ce909946bbad1b82cdb5150e38c7fa7"
         }
       ],
       "key": "stream"
