@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "test(black-october): run the three normal-PowerShell tests as a normal PowerShell (#10630)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/d4e343c4fe0cdde7a1875b86ccc4ed93da3e70f4"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(context-gate): measure against the window Claude Code 2.1.345 reports; sign in with c",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/85aff96335a3fe1a9834887b29b2fafdba60f1d2"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "feat(lexicon): grip-lexicon bank writes and accepts behaviour banks honestly (#10596)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/e78d1ad3bee5a5cfab118ad60752edf6d993abf0"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(side-note): verify side-agent notes claim by claim and measure how often they hold (#",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/60d5b791e5ad2fc5e2399ee4568fae888eeceb5a"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "52 changes / 7 days",
+      "value": "53 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
