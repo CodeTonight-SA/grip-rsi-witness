@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "chore(cc-auto-harness): record the Claude Code 2.1.345 run in the ledger (#10622)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/c335671ddb5111872d864c65d63b13ca9d83f709"
+        },
+        {
+          "kind": "shipped",
           "tldr": "test(black-october): run the three normal-PowerShell tests as a normal PowerShell (#10630)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/d4e343c4fe0cdde7a1875b86ccc4ed93da3e70f4"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "feat(hooks): check a side-agent note's claims as it arrives and point the session at /side",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/065eeb28a5c13b59148239f8ef96699da2e2ec7b"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(lexicon): grip-lexicon bank writes and accepts behaviour banks honestly (#10596)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/e78d1ad3bee5a5cfab118ad60752edf6d993abf0"
         }
       ],
       "key": "stream"
