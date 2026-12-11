@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(side-note): verify side-agent notes claim by claim and measure how often they hold (#",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/60d5b791e5ad2fc5e2399ee4568fae888eeceb5a"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(lexicon): the behaviour detent probes any candidate text against its bank (#10588)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/679ebadd4ce909946bbad1b82cdb5150e38c7fa7"
         },
@@ -36,17 +41,12 @@
           "kind": "shipped",
           "tldr": "fix(recall): fold MEMORY pointer hook text into indexed bodies; fall back on refresh failu",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/939ba173d320644e160edec80b6d20654dc75f9b"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(harness): the harness commands print and read UTF-8 whatever the code page is (GRIP#68",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/172bc15bdad5d2d0b17771d9732f70ea67f1f1ed"
         }
       ],
       "key": "stream"
     },
     {
-      "caption": "13 of 386 verdicts rest on a resolvable metric; the other 373 were graded from a sentinel that means no collector exists, and are NOT evidence. 894 hypotheses registered.",
+      "caption": "13 of 386 verdicts rest on a resolvable metric; the other 373 were graded from a sentinel that means no collector exists, and are NOT evidence. 895 hypotheses registered.",
       "key": "hypotheses",
       "label": "Hypotheses tested (grounded)",
       "value": "9 confirmed / 4 refuted",
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "49 changes / 7 days",
+      "value": "50 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
@@ -70,6 +70,10 @@
       "key": "dojo",
       "mesh": "grip-session-mesh over Tailscale · HAPPIverse public constellation — newest commands surface here on every autonomous refresh.",
       "newest": [
+        {
+          "desc": "Verifies a note offered by a Claude Code side agent claim by claim with read-onl",
+          "name": "/side-note"
+        },
         {
           "desc": "Holds a spoken conversation between the operator and the live GRIP session with ",
           "name": "/talk"
@@ -89,10 +93,6 @@
         {
           "desc": "Takes one idea from the operator and makes it the first record of a signed, repl",
           "name": "/idea"
-        },
-        {
-          "desc": "Shows where the operator's Apple Find My devices and items are, whether they are",
-          "name": "/find-my"
         }
       ],
       "tip": "Rate-limited never blocks: a transient 429 is a retry/failover signal, not a halt."
