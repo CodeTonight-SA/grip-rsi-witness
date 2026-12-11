@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "test: check get_username() against GRIP_USER, not the machine's own name (#10624)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/58c86dd87514302c0df99e20a63dd7672b142878"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix: a council seat that answers only with tool-call markup no longer counts as a position",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/a6f58a101e60bcd169f01900c89f5875b74b9e4e"
         },
@@ -36,17 +41,12 @@
           "kind": "shipped",
           "tldr": "fix(hooks): the four files in hooks that can refuse read a child program's text as UTF-8 (",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/09d485bc3497ef93542e615cfa70625370e309c9"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(hooks): the style banner points at the preset instead of repeating it (#10565)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/5cce3769f22d73a2b4c5f4aaad7e328da56409b4"
         }
       ],
       "key": "stream"
     },
     {
-      "caption": "13 of 386 verdicts rest on a resolvable metric; the other 373 were graded from a sentinel that means no collector exists, and are NOT evidence. 895 hypotheses registered.",
+      "caption": "13 of 386 verdicts rest on a resolvable metric; the other 373 were graded from a sentinel that means no collector exists, and are NOT evidence. 896 hypotheses registered.",
       "key": "hypotheses",
       "label": "Hypotheses tested (grounded)",
       "value": "9 confirmed / 4 refuted",
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "50 changes / 7 days",
+      "value": "51 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
