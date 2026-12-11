@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "docs(side-note): say when a claim is not material (#10626)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/e5a7253c6d056b3c7964449b3c7a2e678aefe5cf"
+        },
+        {
+          "kind": "shipped",
           "tldr": "test: check get_username() against GRIP_USER, not the machine's own name (#10624)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/58c86dd87514302c0df99e20a63dd7672b142878"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "feat(lexicon): the behaviour detent probes any candidate text against its bank (#10588)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/679ebadd4ce909946bbad1b82cdb5150e38c7fa7"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(hooks): the four files in hooks that can refuse read a child program's text as UTF-8 (",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/09d485bc3497ef93542e615cfa70625370e309c9"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "51 changes / 7 days",
+      "value": "52 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
