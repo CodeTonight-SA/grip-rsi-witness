@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix: /connect gives Codex the real path for its last-message file (#10606)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/789b5bc77d63daf2a09bc149a11963c46972c01f"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(hooks): check a side-agent note's claims as it arrives and point the session at /side",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/065eeb28a5c13b59148239f8ef96699da2e2ec7b"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "docs(kern): deeper verbatim cuts to both CLAUDE.md files, approved by V>> on 2026-12-10 (#",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/141556439dd74ad090480ca7d9d038a0ef465489"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(rules): put verify-canonical's working instructions back where sessions read them (#10",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/e2a10c2e292b41fc91d50ec8ef6bff78af3e597f"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "49 changes / 7 days",
+      "value": "50 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
