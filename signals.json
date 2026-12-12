@@ -4,6 +4,16 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(idr): a linked worktree uses its install's keys and decision chains (#10620)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/34d8863a8245d9203ee4f231f8d8214e4abdf1f6"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix: sovereign council stops counting an empty or cut-off reply as answered (#10638)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/9841042b1b1cd392eb4f79b4667b6cd0d0b3b4ce"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix: a text-only Claude seat no longer carries the operator's 128K-token setup (#10628)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/3ab3bcbe95cf0a9bdd1bde3f36f46a319245d8fb"
         },
@@ -31,16 +41,6 @@
           "kind": "shipped",
           "tldr": "test(black-october): run the three normal-PowerShell tests as a normal PowerShell (#10630)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/d4e343c4fe0cdde7a1875b86ccc4ed93da3e70f4"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(context-gate): measure against the window Claude Code 2.1.345 reports; sign in with c",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/85aff96335a3fe1a9834887b29b2fafdba60f1d2"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "docs(side-note): say when a claim is not material (#10626)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/e5a7253c6d056b3c7964449b3c7a2e678aefe5cf"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "50 changes / 7 days",
+      "value": "52 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
