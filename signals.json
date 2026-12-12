@@ -4,6 +4,16 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(cctv): GRIP CCTV, the attic Mac as a private camera with sound (Phase 1) (#10629)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/ef76ba63821cfbae092827a76868b7757338e09a"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "docs(cc-auto-harness): reconcile the ledger tally and write the snapshot hash in full (#10",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/5e1e21b78d7f13e12a0d5e415311ee27f988d50f"
+        },
+        {
+          "kind": "shipped",
           "tldr": "chore(cc-auto-harness): record the Claude Code 2.1.345 run in the ledger (#10622)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/c335671ddb5111872d864c65d63b13ca9d83f709"
         },
@@ -31,16 +41,6 @@
           "kind": "shipped",
           "tldr": "fix: a council seat that answers only with tool-call markup no longer counts as a position",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/a6f58a101e60bcd169f01900c89f5875b74b9e4e"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix: /connect gives Codex the real path for its last-message file (#10606)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/789b5bc77d63daf2a09bc149a11963c46972c01f"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(hooks): check a side-agent note's claims as it arrives and point the session at /side",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/065eeb28a5c13b59148239f8ef96699da2e2ec7b"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "52 changes / 7 days",
+      "value": "54 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
