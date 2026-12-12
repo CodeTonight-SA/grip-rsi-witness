@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(mcp): an MCP server's token stays off the command line and out of the chat (#10648)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/53096d6e4ffd9db5146b8b17200ee58242fa834f"
+        },
+        {
+          "kind": "shipped",
           "tldr": "Claude Code keep-up run 2.1.345: the backlog is decided, and owners hear that session hist",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/0d4c01ab85c7e652f2d30eb79f401b4dc906a4b5"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(cctv): act on the council review, and give uploads their own sshd (#10633)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/294556ab5c8bc74f6a5ba6cc288b9eaa30178b3f"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(cctv): GRIP CCTV, the attic Mac as a private camera with sound (Phase 1) (#10629)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/ef76ba63821cfbae092827a76868b7757338e09a"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "55 changes / 7 days",
+      "value": "56 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
