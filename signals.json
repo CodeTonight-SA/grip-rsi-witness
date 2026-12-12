@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(messenger): the link to the store no longer fails quietly (#10641)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/59e44a85519b3419fe41db7622fa66975e66b03e"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(mcp): an MCP server's token stays off the command line and out of the chat (#10648)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/53096d6e4ffd9db5146b8b17200ee58242fa834f"
         },
@@ -36,17 +41,12 @@
           "kind": "shipped",
           "tldr": "fix: a text-only Claude seat no longer carries the operator's 128K-token setup (#10628)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/3ab3bcbe95cf0a9bdd1bde3f36f46a319245d8fb"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(cctv): act on the council review, and give uploads their own sshd (#10633)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/294556ab5c8bc74f6a5ba6cc288b9eaa30178b3f"
         }
       ],
       "key": "stream"
     },
     {
-      "caption": "13 of 386 verdicts rest on a resolvable metric; the other 373 were graded from a sentinel that means no collector exists, and are NOT evidence. 896 hypotheses registered.",
+      "caption": "13 of 386 verdicts rest on a resolvable metric; the other 373 were graded from a sentinel that means no collector exists, and are NOT evidence. 897 hypotheses registered.",
       "key": "hypotheses",
       "label": "Hypotheses tested (grounded)",
       "value": "9 confirmed / 4 refuted",
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "56 changes / 7 days",
+      "value": "57 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
