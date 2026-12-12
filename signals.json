@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix: route a council's claude -p seat through HAL's wire when it is healthy (#10616)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/760673352f091be2dcd4d591222b52ca590f37a6"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix: a council seat cut off inside a tool call no longer counts as an answer (#10617)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/6b6de2d3467d27c39a82de02534bc56ef524e20e"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "docs(cc-auto-harness): reconcile the ledger tally and write the snapshot hash in full (#10",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/5e1e21b78d7f13e12a0d5e415311ee27f988d50f"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "chore(cc-auto-harness): record the Claude Code 2.1.345 run in the ledger (#10622)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/c335671ddb5111872d864c65d63b13ca9d83f709"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "53 changes / 7 days",
+      "value": "54 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
