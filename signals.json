@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(messenger): the server answers at once and alerts the phone, with a critical alert fo",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/fe25fb8825ab55bbb0f4ff14b1fd9958edf8cc71"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(messenger): the link to the store no longer fails quietly (#10641)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/59e44a85519b3419fe41db7622fa66975e66b03e"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix: sovereign council stops counting an empty or cut-off reply as answered (#10638)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/9841042b1b1cd392eb4f79b4667b6cd0d0b3b4ce"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix: a text-only Claude seat no longer carries the operator's 128K-token setup (#10628)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/3ab3bcbe95cf0a9bdd1bde3f36f46a319245d8fb"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "57 changes / 7 days",
+      "value": "58 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
