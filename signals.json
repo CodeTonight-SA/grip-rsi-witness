@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(cctv): act on the council review, and give uploads their own sshd (#10633)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/294556ab5c8bc74f6a5ba6cc288b9eaa30178b3f"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(cctv): GRIP CCTV, the attic Mac as a private camera with sound (Phase 1) (#10629)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/ef76ba63821cfbae092827a76868b7757338e09a"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "test: check get_username() against GRIP_USER, not the machine's own name (#10624)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/58c86dd87514302c0df99e20a63dd7672b142878"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix: a council seat that answers only with tool-call markup no longer counts as a position",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/a6f58a101e60bcd169f01900c89f5875b74b9e4e"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "54 changes / 7 days",
+      "value": "50 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
