@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix: a text-only Claude seat no longer carries the operator's 128K-token setup (#10628)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/3ab3bcbe95cf0a9bdd1bde3f36f46a319245d8fb"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(cctv): act on the council review, and give uploads their own sshd (#10633)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/294556ab5c8bc74f6a5ba6cc288b9eaa30178b3f"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "docs(side-note): say when a claim is not material (#10626)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/e5a7253c6d056b3c7964449b3c7a2e678aefe5cf"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "test: check get_username() against GRIP_USER, not the machine's own name (#10624)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/58c86dd87514302c0df99e20a63dd7672b142878"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "49 changes / 7 days",
+      "value": "50 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
