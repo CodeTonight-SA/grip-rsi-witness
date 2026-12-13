@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(meeting-minds): /meeting-minds, a planning council that never rests on one answer (#1",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/94787b27635f04a96bf964f17388e54b24b7ac78"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(ultrathink): Gemini 4 Carbon takes the trio's third seat from DeepSeek v4 Pro (#10662",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/7b52f69fcffe35234e6c692fa6e9659f7727d64a"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(messenger): the link to the store no longer fails quietly (#10641)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/59e44a85519b3419fe41db7622fa66975e66b03e"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(mcp): an MCP server's token stays off the command line and out of the chat (#10648)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/53096d6e4ffd9db5146b8b17200ee58242fa834f"
         }
       ],
       "key": "stream"
