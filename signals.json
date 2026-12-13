@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "docs(rules): after three review rounds, only a serious finding holds a merge (#10649)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/7d4bfbb3a3867b2c606c36386c49568648f8b489"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(kern): bank authoring refuses questions about a rule's origin story (#10656)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/d7b5a7b1dcf5d8dcfcb243ec880468ae755c41b5"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix: a council seat cut off inside a tool call no longer counts as an answer (#10617)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/6b6de2d3467d27c39a82de02534bc56ef524e20e"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(idr): a linked worktree uses its install's keys and decision chains (#10620)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/34d8863a8245d9203ee4f231f8d8214e4abdf1f6"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "48 changes / 7 days",
+      "value": "49 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
