@@ -4,6 +4,16 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(tick): a scheduled step that fails tells the operator why (#10635)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/6f63f9c781b0f9f3d674b7612218ec9b35f03c6a"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix(pr-monitor): read AGORA verdicts again, only from the Actions bot, and say when a read",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/adb93d81c12e3d1f905f182455c7804382422f62"
+        },
+        {
+          "kind": "shipped",
           "tldr": "docs(rules): after three review rounds, only a serious finding holds a merge (#10649)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/7d4bfbb3a3867b2c606c36386c49568648f8b489"
         },
@@ -31,16 +41,6 @@
           "kind": "shipped",
           "tldr": "Claude Code keep-up run 2.1.345: the backlog is decided, and owners hear that session hist",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/0d4c01ab85c7e652f2d30eb79f401b4dc906a4b5"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix: route a council's claude -p seat through HAL's wire when it is healthy (#10616)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/760673352f091be2dcd4d591222b52ca590f37a6"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix: a council seat cut off inside a tool call no longer counts as an answer (#10617)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/6b6de2d3467d27c39a82de02534bc56ef524e20e"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "49 changes / 7 days",
+      "value": "51 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
