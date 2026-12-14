@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(messenger): an alert is not lost to a crash, and four more points from the council (#1",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/3c4b18543b71d6f3ed96ba62eefd31321e774e38"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(messenger): a profile for each person: their own look, their own words, their own GRI",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/7ba3d046b1ae6aa2a528222e5e15049aec84f40a"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(connect): the team-plan step applies the run's own path rules and shields before it cu",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/80b7cedc0d3bd921832c969a9d34148bee9820b2"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "test(side-note): two side-note tests run on Windows, and a third no longer passes there fo",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/c0245afe0743a379c625b9c18f20da5583e8c140"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "60 changes / 7 days",
+      "value": "61 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
