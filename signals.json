@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "security(grip-channel): protobufjs 7.6.5 to 7.6.6 in the WhatsApp and Slack bridge (Depend",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/e5d1acc3c9fe379711b78331e3ada74c65683360"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(connect): a team plan's tests must test, and a coder's interface must say what it does",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/340d05c8b7c2665f6564a200b78d8e2bfe0d64d6"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "docs(rules): after three review rounds, only a serious finding holds a merge (#10649)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/7d4bfbb3a3867b2c606c36386c49568648f8b489"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(kern): bank authoring refuses questions about a rule's origin story (#10656)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/d7b5a7b1dcf5d8dcfcb243ec880468ae755c41b5"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "52 changes / 7 days",
+      "value": "53 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
