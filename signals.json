@@ -4,6 +4,16 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(connect): a team plan's tests must test, and a coder's interface must say what it does",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/340d05c8b7c2665f6564a200b78d8e2bfe0d64d6"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "feat(connect): the team plan for /connect v2, chosen from a /meeting-minds meeting (#10669",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/90d5a78cf74b01aa3082c2f8a3d2d2623d579410"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(meeting-minds): /meeting-minds, a planning council that never rests on one answer (#1",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/94787b27635f04a96bf964f17388e54b24b7ac78"
         },
@@ -31,16 +41,6 @@
           "kind": "shipped",
           "tldr": "feat(kern): bank authoring refuses questions about a rule's origin story (#10656)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/d7b5a7b1dcf5d8dcfcb243ec880468ae755c41b5"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(messenger): the server answers at once and alerts the phone, with a critical alert fo",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/fe25fb8825ab55bbb0f4ff14b1fd9958edf8cc71"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(messenger): the link to the store no longer fails quietly (#10641)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/59e44a85519b3419fe41db7622fa66975e66b03e"
         }
       ],
       "key": "stream"
