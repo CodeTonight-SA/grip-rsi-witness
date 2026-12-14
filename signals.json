@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(connect): the team-plan step applies the run's own path rules and shields before it cu",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/80b7cedc0d3bd921832c969a9d34148bee9820b2"
+        },
+        {
+          "kind": "shipped",
           "tldr": "test(side-note): two side-note tests run on Windows, and a third no longer passes there fo",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/c0245afe0743a379c625b9c18f20da5583e8c140"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(connect): a team plan's tests must test, and a coder's interface must say what it does",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/340d05c8b7c2665f6564a200b78d8e2bfe0d64d6"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(connect): the team plan for /connect v2, chosen from a /meeting-minds meeting (#10669",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/90d5a78cf74b01aa3082c2f8a3d2d2623d579410"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "56 changes / 7 days",
+      "value": "57 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
