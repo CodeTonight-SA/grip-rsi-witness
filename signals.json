@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(messenger): sends that cannot be lost, and marks that stay true (#10696)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/0a53469ad7ff2a7abf9caa97bcc157f3acc92aa4"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(messenger): show honestly who is there, and add a wave (#10694)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/4aa56c852446fdbbfcf228fff6d85d091c9a0452"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "feat(hal): forward HAL's warnings to the operator through /notify (#10673)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/f7eb397f7027b415d0238ee46f3deca423e57cb2"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(connect): text-only coders for /connect v2, and a write that no link can redirect (#1",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/8525785e0204e81683633278056e7f5f9eaa8954"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "58 changes / 7 days",
+      "value": "59 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
