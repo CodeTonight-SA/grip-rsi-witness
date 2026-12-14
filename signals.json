@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(models): onboard GPT-6.3 Astra and three OpenRouter routes (#10682)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/55b1e37c683ed247f5593322f11b3ea7eec1ab1b"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(messenger): an alert is not lost to a crash, and four more points from the council (#1",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/3c4b18543b71d6f3ed96ba62eefd31321e774e38"
         },
@@ -36,17 +41,12 @@
           "kind": "shipped",
           "tldr": "feat(meeting-minds): GRIP decides what of its own record travels with a question (#10687)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/d8e7e6522f8ba10ef85971486a0503c6d0ecaacc"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(connect): the team-plan step applies the run's own path rules and shields before it cu",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/80b7cedc0d3bd921832c969a9d34148bee9820b2"
         }
       ],
       "key": "stream"
     },
     {
-      "caption": "13 of 386 verdicts rest on a resolvable metric; the other 373 were graded from a sentinel that means no collector exists, and are NOT evidence. 901 hypotheses registered.",
+      "caption": "13 of 386 verdicts rest on a resolvable metric; the other 373 were graded from a sentinel that means no collector exists, and are NOT evidence. 915 hypotheses registered.",
       "key": "hypotheses",
       "label": "Hypotheses tested (grounded)",
       "value": "9 confirmed / 4 refuted",
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "61 changes / 7 days",
+      "value": "62 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
