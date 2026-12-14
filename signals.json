@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(messenger): show honestly who is there, and add a wave (#10694)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4aa56c852446fdbbfcf228fff6d85d091c9a0452"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(meeting-minds): only a regular file unchanged on disk from main may lend its title (#1",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/aafd05b4a9a21b0a29b3c6dfa5770326a480ae74"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "feat(connect): text-only coders for /connect v2, and a write that no link can redirect (#1",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/8525785e0204e81683633278056e7f5f9eaa8954"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(effort): only the main session runs at max, and each agent at its own level (#10667)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/743fc5619cdc73c9a5566e58a3e888baef9e2864"
         }
       ],
       "key": "stream"
