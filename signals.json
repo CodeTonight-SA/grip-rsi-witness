@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(connect): grip-connect run --team plans by module, codes each module, then checks, re",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/28a5ad86c76fea2272f798c410e9cc5a33ae5004"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(meeting-minds): the on-disk check never pairs renames, and drops the empty name (#1071",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/e5ffe6d79be803612f9bcf53cd94f9bf3216c61b"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "feat(messenger): sends that cannot be lost, and marks that stay true (#10696)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/0a53469ad7ff2a7abf9caa97bcc157f3acc92aa4"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(messenger): show honestly who is there, and add a wave (#10694)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4aa56c852446fdbbfcf228fff6d85d091c9a0452"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "64 changes / 7 days",
+      "value": "65 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
