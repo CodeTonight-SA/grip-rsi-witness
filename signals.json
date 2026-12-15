@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(models): onboard local uncensored catalogue anchor (#10756)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/6c4a34a2eeac46133e601a575729ca47afd07a48"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(how-to): the lessons say what the commands really print (#10750)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/fd03e352cdb9be25d3973d48d1c4c0f9741dc1ca"
         },
@@ -36,17 +41,12 @@
           "kind": "shipped",
           "tldr": "fix(radar): the issue watch keeps the link whole and ages its digest (#10736)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/4ef6fdbd0cc13560ec407ab5d9496a903b071ab2"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(radar): watch the GitHub issues the operator names for new comments (#10734)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4888c864ab1e79e1d53bdbc89c88a456fc606457"
         }
       ],
       "key": "stream"
     },
     {
-      "caption": "13 of 386 verdicts rest on a resolvable metric; the other 373 were graded from a sentinel that means no collector exists, and are NOT evidence. 931 hypotheses registered.",
+      "caption": "13 of 386 verdicts rest on a resolvable metric; the other 373 were graded from a sentinel that means no collector exists, and are NOT evidence. 962 hypotheses registered.",
       "key": "hypotheses",
       "label": "Hypotheses tested (grounded)",
       "value": "9 confirmed / 4 refuted",
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "77 changes / 7 days",
+      "value": "78 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
