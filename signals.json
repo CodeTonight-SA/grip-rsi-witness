@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "76 changes / 7 days",
+      "value": "75 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
@@ -95,7 +95,7 @@
           "name": "/idea"
         }
       ],
-      "tip": "Declared input must reach the actor — an accepted flag nothing reads is a lie about influence."
+      "tip": "The shared tree is not canonical: resolve any decision-gating read against origin/main."
     }
   ]
 }
