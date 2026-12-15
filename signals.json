@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "security(grip-mobile): upgrade Expo to SDK 57 to clear zod, glob and minimatch alerts (MAJ",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/d95c413dc595d7a841e3bd926243eb45b1fa5344"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(radar): the issue watch keeps the link whole and ages its digest (#10736)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/4ef6fdbd0cc13560ec407ab5d9496a903b071ab2"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "feat(agents): effort levels that learn from tests, both ways and with brakes (#10725)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/6bb93934e34967c5e9e958eaa904ccd596101ac7"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(connect): settle each team-run reservation to what its provider billed (#10722)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/96aac5e665f09d569b9556f1e04c34677b51683b"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "75 changes / 7 days",
+      "value": "76 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
