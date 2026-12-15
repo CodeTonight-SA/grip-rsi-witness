@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "the list watch reads Spam and Trash and leaves drafts out",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/2941e1092998fb0ec9feb8b2508dafdbee64ca7e"
+        },
+        {
+          "kind": "shipped",
           "tldr": "test(windows): six test files near the safety checks run on Windows (GRIP#10678) (#10742)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/8bb7053f73e73a0d095cc5a66529fe8394b1a441"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(agora): order follow-ups by review priority (#10718)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/ccd0b4d8979ede13936a4af28a55a0c3126e23f7"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "chore(agents): effort levels from the test of 2026-12-15 (#10729)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4822e2090b4545d236b684c45b20e5059cd75de5"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "75 changes / 7 days",
+      "value": "76 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
