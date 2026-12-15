@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(radar): watch the GitHub issues the operator names for new comments (#10734)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4888c864ab1e79e1d53bdbc89c88a456fc606457"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(radar): the list watch reports emphasised work first (#10732)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/906f1906826b46148cfcf7fd3df315dc22fed698"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(agents): two agents can no longer destroy work, and every effort level has a reason (#",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/d4098bc88748f2fe3d7840c7ebeb352542569a1c"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(connect): every metered call of a team run reserves its worst case against a 10 USD t",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/672332c4cf782d95977ebbeaa31390091ec9e404"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "73 changes / 7 days",
+      "value": "74 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
