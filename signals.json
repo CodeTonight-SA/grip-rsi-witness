@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(how-to): the lessons say what the commands really print (#10750)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/fd03e352cdb9be25d3973d48d1c4c0f9741dc1ca"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(merge-authority): hold changes to the agent-level loop's limits for a human merge (#10",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/0481a98987decf8ffb1b6205cfee3ad4461b6480"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "feat(radar): watch the GitHub issues the operator names for new comments (#10734)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/4888c864ab1e79e1d53bdbc89c88a456fc606457"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(radar): the list watch reports emphasised work first (#10732)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/906f1906826b46148cfcf7fd3df315dc22fed698"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "76 changes / 7 days",
+      "value": "77 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
