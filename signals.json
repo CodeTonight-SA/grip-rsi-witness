@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(connect): a NaN or infinite usage count is an unknown bill, and a settled figure can b",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/2d73944c1719e59677392996388bcfb1f3055f18"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(agents): effort levels that learn from tests, both ways and with brakes (#10725)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/6bb93934e34967c5e9e958eaa904ccd596101ac7"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "feat(messenger): notes a person keeps for the other to find (#10711)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/7ce091c5e2fc15851a9c019575d107b79ba7a138"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(models): onboard GPT-6.3 Astra and three OpenRouter routes (#10682)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/55b1e37c683ed247f5593322f11b3ea7eec1ab1b"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "69 changes / 7 days",
+      "value": "70 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
