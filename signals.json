@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(connect): an error while settling a bill never costs the call's answer (#10829)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/35d2173a31a95d196fe139d1d84dc0d831267b17"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(connect): a count no call could bill is unknown, so the call keeps its answer (#10827)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/4f344cd36181547b9ef4b2a5430a8a14d2f0c903"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "feat: GRIP Eyes guardrails, so the operator never approves unreviewed code by accident (#1",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/fc043de812d3945d30b93470e6e4fd9c3d21ff03"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(work-tracker): grip-work scan, board and serve, and the /work skill (#10809)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/8d40a41247c43456f6832d81d77d4772c126afec"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "105 changes / 7 days",
+      "value": "106 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
