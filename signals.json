@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(roundtable): a chat reply that is not JSON is one failed advisor, not a crash (#10812)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/6a8061d6c7db85c328515d98976696522737df28"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(infer): land the abandoned /infer, /busy, /just-quickly and council work (#10765)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/7269769b5a70333d606b1821239fdb976fca5205"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "security(grip-mcp-desktop): raise semver to 7.8.6 (GHSA-rfgr-cjwv-66j6) (#10803)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/ea69f7352dc1f3cd03affef13d98d976fc044c2f"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "security(grip-web): raise semver to 6.3.2 (GHSA-rfgr-cjwv-66j6) (#10800)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/772fb13a5868adfaa97a72ea1fd6018526fd333b"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "97 changes / 7 days",
+      "value": "98 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
