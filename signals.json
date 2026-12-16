@@ -4,6 +4,16 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(connect): a codex-6.3 coder seat runs GPT-6.3 Astra on the subscription (#10758)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/70e3a1e781bcf87d8f4614027de1c5e52b5fb41c"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix(how-to): the last lessons say no more than their sources do (#10759)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/b64dcf74e7f7d1989f8768799e8d3451d2d08dcc"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(models): onboard local uncensored catalogue anchor (#10756)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/6c4a34a2eeac46133e601a575729ca47afd07a48"
         },
@@ -31,16 +41,6 @@
           "kind": "shipped",
           "tldr": "test(safety-tests): the deploy and audit tests start the check with the interpreter that r",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/78dbedfef0e93fbbbe0fbdb0570d4cfe76128670"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "security(grip-mobile): upgrade Expo to SDK 57 to clear zod, glob and minimatch alerts (MAJ",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/d95c413dc595d7a841e3bd926243eb45b1fa5344"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(radar): the issue watch keeps the link whole and ages its digest (#10736)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4ef6fdbd0cc13560ec407ab5d9496a903b071ab2"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "78 changes / 7 days",
+      "value": "80 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
