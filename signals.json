@@ -4,6 +4,16 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(narration): compose a TTS delivery directive from the goal and memory (#10782)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/dd31274838573206dee865387853b7fa8a6904ed"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "security(grip-explainers): raise semver to 7.8.6 (GHSA-rfgr-cjwv-66j6) (#10804)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/8e82f37fa99cdb9c94e5a33a5a55122a259005c0"
+        },
+        {
+          "kind": "shipped",
           "tldr": "security(grip-mcp-desktop): raise semver to 7.8.6 (GHSA-rfgr-cjwv-66j6) (#10803)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/ea69f7352dc1f3cd03affef13d98d976fc044c2f"
         },
@@ -31,16 +41,6 @@
           "kind": "shipped",
           "tldr": "docs(finish): run the advisory seatbelt check when a PR touches a GRIP web app (#10789)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/9b12d5627aa750c96e5f5ec6bda6f3216e48569b"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "test(connect): pin AGORA's two chat-usage questions as tests (#10795)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/3be462c750bf4b2af495bf809eb7947a51a06987"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat: GRIP Eyes, a Mac app that reads only the windows its operator chooses (#10761)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/bb9ad10280d34b169ee3e4c93d9161d76e9ea1bf"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "92 changes / 7 days",
+      "value": "94 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
