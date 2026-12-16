@@ -4,6 +4,26 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(work-tracker): the tracker's evidence model, collectors, probe, views, page and serve",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/e5d4badf8be8dc4be4299dc6928ad70972609420"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "docs(finish): run the advisory seatbelt check when a PR touches a GRIP web app (#10789)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/9b12d5627aa750c96e5f5ec6bda6f3216e48569b"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "test(connect): pin AGORA's two chat-usage questions as tests (#10795)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/3be462c750bf4b2af495bf809eb7947a51a06987"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "feat: GRIP Eyes, a Mac app that reads only the windows its operator chooses (#10761)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/bb9ad10280d34b169ee3e4c93d9161d76e9ea1bf"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(cost): add an hourly cost-checkpoint launchd script (#10764)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/0d018c28222ba9b48940796cb70e656ab21367d6"
         },
@@ -21,26 +41,6 @@
           "kind": "shipped",
           "tldr": "feat(seatbelt): an advisory, sandboxed browser check of a GRIP web app's build (#10752)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/9ed66da037d0bf27a453a459dc8cb0f9fe052d34"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(connect): the chat transport records its usage, so grok-4.6's reservation settles (#10",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/c2135dab43fbf6c7e26a9366ff4ce5a3ffaeb966"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(connect): a codex-6.3 coder seat runs GPT-6.3 Astra on the subscription (#10758)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/70e3a1e781bcf87d8f4614027de1c5e52b5fb41c"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(how-to): the last lessons say no more than their sources do (#10759)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/b64dcf74e7f7d1989f8768799e8d3451d2d08dcc"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(models): onboard local uncensored catalogue anchor (#10756)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/6c4a34a2eeac46133e601a575729ca47afd07a48"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "85 changes / 7 days",
+      "value": "89 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
