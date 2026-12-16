@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(grip-channel): admit a sender from a gitignored local allowlist file (#10820)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/85092d6db541bd5c6194f74663086d244fea1098"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(connect): a stop ends a claude -p or codex seat that is already running (#10816)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/65085ceb3936b4adb5dc3a52c96d97907ab62bca"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "feat(work-tracker): the board updates itself, and three pixel fixes (#10807)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/235ad94bd39497c7242a517fc49156076ff9f121"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(binary-origin): add a read-only Mach-O and Homebrew-provenance checker (#10763)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/392581746ffff97257b161f73cc082a423075c71"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "102 changes / 7 days",
+      "value": "103 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
