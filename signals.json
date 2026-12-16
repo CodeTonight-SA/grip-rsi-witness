@@ -4,6 +4,16 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(seatbelt): an advisory, sandboxed browser check of a GRIP web app's build (#10752)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/9ed66da037d0bf27a453a459dc8cb0f9fe052d34"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix(connect): the chat transport records its usage, so grok-4.6's reservation settles (#10",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/c2135dab43fbf6c7e26a9366ff4ce5a3ffaeb966"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(connect): a codex-6.3 coder seat runs GPT-6.3 Astra on the subscription (#10758)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/70e3a1e781bcf87d8f4614027de1c5e52b5fb41c"
         },
@@ -31,16 +41,6 @@
           "kind": "shipped",
           "tldr": "the list watch reads Spam and Trash and leaves drafts out",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/2941e1092998fb0ec9feb8b2508dafdbee64ca7e"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "test(windows): six test files near the safety checks run on Windows (GRIP#10678) (#10742)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/8bb7053f73e73a0d095cc5a66529fe8394b1a441"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "test(safety-tests): the deploy and audit tests start the check with the interpreter that r",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/78dbedfef0e93fbbbe0fbdb0570d4cfe76128670"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "80 changes / 7 days",
+      "value": "82 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
