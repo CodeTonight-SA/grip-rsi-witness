@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(relay): start guest sessions with none of the operator's context (#10837)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/1b5a9e0d8a888923b14c8b5d8025cb785edf9994"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(relay): keep the WhatsApp label inside the fail-soft try (#10834)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/56965a9be586ea30a4ce66de8acfb2f9c1ae0e62"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(connect): a meter refuses a stop check it cannot call; three review notes (#10823)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/05857814b5e3a9181d7f3d0e1b906e06a70bb55e"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(relay): add a zero-tool guest tier to the WhatsApp relay (#10822)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/e96b9e3cf98565e16a6f116a9887b4ea616cc80d"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "109 changes / 7 days",
+      "value": "110 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
