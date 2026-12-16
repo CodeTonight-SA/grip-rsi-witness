@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(relay): keep the WhatsApp label inside the fail-soft try (#10834)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/56965a9be586ea30a4ce66de8acfb2f9c1ae0e62"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix: GRIP Eyes' signed build copies main's sources from the top of the checkout (#10832)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/7f94ae0603c9ce6b9d7056effd7289e733e9ecda"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "feat(relay): add a zero-tool guest tier to the WhatsApp relay (#10822)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/e96b9e3cf98565e16a6f116a9887b4ea616cc80d"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(grip-channel): admit a sender from a gitignored local allowlist file (#10820)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/85092d6db541bd5c6194f74663086d244fea1098"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "108 changes / 7 days",
+      "value": "109 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
