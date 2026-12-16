@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(connect): the meter's last small items from review (#10825)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/b2eee7f44232e2af90db86d90a279f9c5d34e538"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(connect): a meter refuses a stop check it cannot call; three review notes (#10823)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/05857814b5e3a9181d7f3d0e1b906e06a70bb55e"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(connect): a meter cannot be built without the run's brakes (#10814)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/7acdfd0434f6c2545fcef5437f9a47dc17663650"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(roundtable): a chat reply that is not JSON is one failed advisor, not a crash (#10812)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/6a8061d6c7db85c328515d98976696522737df28"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "104 changes / 7 days",
+      "value": "105 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
