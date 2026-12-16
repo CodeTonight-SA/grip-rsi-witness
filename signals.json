@@ -4,6 +4,16 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(cost): add an hourly cost-checkpoint launchd script (#10764)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/0d018c28222ba9b48940796cb70e656ab21367d6"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "feat(connect): a stop or a veto ends a team run's meeting and coders at their next call (#",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/baa65a4b2087d48dc4692fd031d44f865bf2da32"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(models): align local uncensored evidence states (#10774)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/0936a2050b9b2464c0b18454fbc1c71bbd12fe47"
         },
@@ -31,16 +41,6 @@
           "kind": "shipped",
           "tldr": "feat(models): onboard local uncensored catalogue anchor (#10756)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/6c4a34a2eeac46133e601a575729ca47afd07a48"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(how-to): the lessons say what the commands really print (#10750)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/fd03e352cdb9be25d3973d48d1c4c0f9741dc1ca"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(merge-authority): hold changes to the agent-level loop's limits for a human merge (#10",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/0481a98987decf8ffb1b6205cfee3ad4461b6480"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "83 changes / 7 days",
+      "value": "85 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
