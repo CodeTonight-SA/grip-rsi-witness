@@ -4,6 +4,16 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(infer): land the abandoned /infer, /busy, /just-quickly and council work (#10765)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/7269769b5a70333d606b1821239fdb976fca5205"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "feat(work-tracker): the board updates itself, and three pixel fixes (#10807)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/235ad94bd39497c7242a517fc49156076ff9f121"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(binary-origin): add a read-only Mach-O and Homebrew-provenance checker (#10763)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/392581746ffff97257b161f73cc082a423075c71"
         },
@@ -31,16 +41,6 @@
           "kind": "shipped",
           "tldr": "security(grip-web): raise semver to 6.3.2 (GHSA-rfgr-cjwv-66j6) (#10800)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/772fb13a5868adfaa97a72ea1fd6018526fd333b"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "security(grip-mobile): raise semver to 6.3.2 and 7.8.6 (GHSA-rfgr-cjwv-66j6) (#10802)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/579d57100eaadb11369c64c872fd4c0b56ad6e91"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "security(grip-channel): raise semver to 7.8.6 (GHSA-rfgr-cjwv-66j6) (#10801)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/1a0826cfaad42231ae7c127ed98259a590da7fb8"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "95 changes / 7 days",
+      "value": "97 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
@@ -71,6 +71,18 @@
       "mesh": "grip-session-mesh over Tailscale · HAPPIverse public constellation — newest commands surface here on every autonomous refresh.",
       "newest": [
         {
+          "desc": "Executes one bounded read-and-write side request while preserving the primary ta",
+          "name": "/just-quickly"
+        },
+        {
+          "desc": "Reduces fresh metadata-only GRIP idle observations into an unknown-safe, dry-run",
+          "name": "/infer"
+        },
+        {
+          "desc": "Declares an explicit TTL-bounded interruption hold independent of /afk",
+          "name": "/busy"
+        },
+        {
           "desc": "Checks a GRIP web app's own production build in a sandboxed browser with getseat",
           "name": "/seatbelt"
         },
@@ -81,18 +93,6 @@
         {
           "desc": "Holds a spoken conversation between the operator and the live GRIP session with ",
           "name": "/talk"
-        },
-        {
-          "desc": "Unified one-shot update of EVERY AI harness on this machine (Claude Code, Codex,",
-          "name": "/nightly-harness-updater"
-        },
-        {
-          "desc": "Rehearses an interview or meeting live and typed, one question at a time",
-          "name": "/mock-interview"
-        },
-        {
-          "desc": "Shows one up-to-date picture of GRIP in one command: sessions, memory, canonical",
-          "name": "/mental-model"
         }
       ],
       "tip": "The shared tree is not canonical: resolve any decision-gating read against origin/main."
