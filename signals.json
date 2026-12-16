@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(connect): a count no call could bill is unknown, so the call keeps its answer (#10827)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4f344cd36181547b9ef4b2a5430a8a14d2f0c903"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(connect): the meter's last small items from review (#10825)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/b2eee7f44232e2af90db86d90a279f9c5d34e538"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "feat(work-tracker): grip-work scan, board and serve, and the /work skill (#10809)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/8d40a41247c43456f6832d81d77d4772c126afec"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(connect): a meter cannot be built without the run's brakes (#10814)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/7acdfd0434f6c2545fcef5437f9a47dc17663650"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "104 changes / 7 days",
+      "value": "105 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
