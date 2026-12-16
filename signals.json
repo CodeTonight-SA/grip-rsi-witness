@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(binary-origin): add a read-only Mach-O and Homebrew-provenance checker (#10763)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/392581746ffff97257b161f73cc082a423075c71"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(work-tracker): five evidence-model points AGORA raised (#10806)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/5e65e2cbda7f2576647b00bf295b5ce116a985c1"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "security(grip-channel): raise semver to 7.8.6 (GHSA-rfgr-cjwv-66j6) (#10801)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/1a0826cfaad42231ae7c127ed98259a590da7fb8"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(work-tracker): the tracker's evidence model, collectors, probe, views, page and serve",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/e5d4badf8be8dc4be4299dc6928ad70972609420"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "94 changes / 7 days",
+      "value": "95 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
