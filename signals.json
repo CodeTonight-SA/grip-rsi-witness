@@ -4,6 +4,16 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(connect): a meter refuses a stop check it cannot call; three review notes (#10823)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/05857814b5e3a9181d7f3d0e1b906e06a70bb55e"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "feat(relay): add a zero-tool guest tier to the WhatsApp relay (#10822)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/e96b9e3cf98565e16a6f116a9887b4ea616cc80d"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(grip-channel): admit a sender from a gitignored local allowlist file (#10820)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/85092d6db541bd5c6194f74663086d244fea1098"
         },
@@ -31,16 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(roundtable): a chat reply that is not JSON is one failed advisor, not a crash (#10812)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/6a8061d6c7db85c328515d98976696522737df28"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(infer): land the abandoned /infer, /busy, /just-quickly and council work (#10765)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/7269769b5a70333d606b1821239fdb976fca5205"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(work-tracker): the board updates itself, and three pixel fixes (#10807)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/235ad94bd39497c7242a517fc49156076ff9f121"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "103 changes / 7 days",
+      "value": "105 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
