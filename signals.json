@@ -4,6 +4,16 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(work-tracker): grip-work scan, board and serve, and the /work skill (#10809)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/8d40a41247c43456f6832d81d77d4772c126afec"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix(connect): a meter cannot be built without the run's brakes (#10814)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/7acdfd0434f6c2545fcef5437f9a47dc17663650"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(roundtable): a chat reply that is not JSON is one failed advisor, not a crash (#10812)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/6a8061d6c7db85c328515d98976696522737df28"
         },
@@ -31,16 +41,6 @@
           "kind": "shipped",
           "tldr": "feat(narration): compose a TTS delivery directive from the goal and memory (#10782)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/dd31274838573206dee865387853b7fa8a6904ed"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "security(grip-explainers): raise semver to 7.8.6 (GHSA-rfgr-cjwv-66j6) (#10804)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/8e82f37fa99cdb9c94e5a33a5a55122a259005c0"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "security(grip-mcp-desktop): raise semver to 7.8.6 (GHSA-rfgr-cjwv-66j6) (#10803)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/ea69f7352dc1f3cd03affef13d98d976fc044c2f"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "98 changes / 7 days",
+      "value": "100 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
@@ -70,6 +70,10 @@
       "key": "dojo",
       "mesh": "grip-session-mesh over Tailscale · HAPPIverse public constellation — newest commands surface here on every autonomous refresh.",
       "newest": [
+        {
+          "desc": "Use /work to track local changes, issues and pull requests through review, merge",
+          "name": "/work"
+        },
         {
           "desc": "Executes one bounded read-and-write side request while preserving the primary ta",
           "name": "/just-quickly"
@@ -89,10 +93,6 @@
         {
           "desc": "Verifies a note offered by a Claude Code side agent claim by claim with read-onl",
           "name": "/side-note"
-        },
-        {
-          "desc": "Holds a spoken conversation between the operator and the live GRIP session with ",
-          "name": "/talk"
         }
       ],
       "tip": "The shared tree is not canonical: resolve any decision-gating read against origin/main."
