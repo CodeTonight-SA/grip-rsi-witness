@@ -4,6 +4,21 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "security(grip-mcp-desktop): raise semver to 7.8.6 (GHSA-rfgr-cjwv-66j6) (#10803)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/ea69f7352dc1f3cd03affef13d98d976fc044c2f"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "security(grip-web): raise semver to 6.3.2 (GHSA-rfgr-cjwv-66j6) (#10800)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/772fb13a5868adfaa97a72ea1fd6018526fd333b"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "security(grip-mobile): raise semver to 6.3.2 and 7.8.6 (GHSA-rfgr-cjwv-66j6) (#10802)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/579d57100eaadb11369c64c872fd4c0b56ad6e91"
+        },
+        {
+          "kind": "shipped",
           "tldr": "security(grip-channel): raise semver to 7.8.6 (GHSA-rfgr-cjwv-66j6) (#10801)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/1a0826cfaad42231ae7c127ed98259a590da7fb8"
         },
@@ -26,21 +41,6 @@
           "kind": "shipped",
           "tldr": "feat: GRIP Eyes, a Mac app that reads only the windows its operator chooses (#10761)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/bb9ad10280d34b169ee3e4c93d9161d76e9ea1bf"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(cost): add an hourly cost-checkpoint launchd script (#10764)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/0d018c28222ba9b48940796cb70e656ab21367d6"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(connect): a stop or a veto ends a team run's meeting and coders at their next call (#",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/baa65a4b2087d48dc4692fd031d44f865bf2da32"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(models): align local uncensored evidence states (#10774)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/0936a2050b9b2464c0b18454fbc1c71bbd12fe47"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "89 changes / 7 days",
+      "value": "92 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
