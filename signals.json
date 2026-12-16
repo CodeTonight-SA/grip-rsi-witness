@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(work-tracker): five evidence-model points AGORA raised (#10806)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/5e65e2cbda7f2576647b00bf295b5ce116a985c1"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(narration): compose a TTS delivery directive from the goal and memory (#10782)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/dd31274838573206dee865387853b7fa8a6904ed"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "feat(work-tracker): the tracker's evidence model, collectors, probe, views, page and serve",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/e5d4badf8be8dc4be4299dc6928ad70972609420"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "docs(finish): run the advisory seatbelt check when a PR touches a GRIP web app (#10789)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/9b12d5627aa750c96e5f5ec6bda6f3216e48569b"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "93 changes / 7 days",
+      "value": "94 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
