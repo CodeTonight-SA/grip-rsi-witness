@@ -1,63 +1,11 @@
 {
   "signals": [
     {
-      "items": [
-        {
-          "kind": "shipped",
-          "tldr": "fix(side-note): a background broly agent checks each side note, so the session keeps worki",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/df5e2ffcb3d2398a336bd78c91610121e2b0ce4b"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(autonomous-mode): the state can be saved a second time on Windows (GRIP#8777) (#10745)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4af875827a446d66dc952ce86433409baab2c3e2"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix: leave GRIP's commands in settings.json plain on Windows (GRIP#10678) (#10872)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/8593602d28f9ca3f99a933828f13d754b8aa2460"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(hooks): the context hook's path tests take a path with backslashes on Windows (GRIP#68",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/2f0e4609d8546aa12eb0abdb445ca5486617141e"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(relay): the transcript size check looks in the folder Claude Code files a relay sessio",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/0fe53b296986b630985267607582c24057f02aca"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(tests): the lexicon probe's link test runs on Windows through a linked folder (GRIP#10",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/8200517ac90d74a78d9760ca1f9750744a014570"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(hooks): a pending quality violation is stored and found under one key on Windows (GRIP",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/3d42431d2b7852e8dfa162b434476523f8e8c3ac"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(windows): start GRIP's own Python in UTF-8 mode (#10859)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/3da482907050ea6f30d1b5e58a39ef173f4f533e"
-        }
-      ],
-      "key": "stream"
-    },
-    {
-      "caption": "13 of 387 verdicts rest on a resolvable metric; the other 374 were graded from a sentinel that means no collector exists, and are NOT evidence. 980 hypotheses registered.",
+      "caption": "13 of 387 verdicts rest on a resolvable metric; the other 374 were graded from a sentinel that means no collector exists, and are NOT evidence. 981 hypotheses registered.",
       "key": "hypotheses",
       "label": "Hypotheses tested (grounded)",
       "value": "9 confirmed / 4 refuted",
       "verify": "python lib/hypothesis_engine.py status"
-    },
-    {
-      "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
-      "key": "velocity",
-      "label": "Shipping velocity",
-      "value": "127 changes / 7 days",
-      "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
       "caption": "Every consequential decision — the what / why / how / believed-when — signed and replayable",
@@ -95,7 +43,7 @@
           "name": "/side-note"
         }
       ],
-      "tip": "A negative claim is only as strong as the search behind it — name the scopes you checked."
+      "tip": "verify-canonical: trust origin/main + the live endpoint + an e2e probe — never a status label."
     }
   ]
 }
