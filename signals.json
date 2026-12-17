@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(relay): build a guest's instructions from checked fields, never free text (#10875)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/c6318fb266cec52a9498e467ab6f2a8d9ccff28a"
+        },
+        {
+          "kind": "shipped",
           "tldr": "test(rea): close sandbox regression follow-ups (#10874)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/f48eea9bae98e2635120cf4160a1106dd1db3067"
         },
@@ -36,17 +41,12 @@
           "kind": "shipped",
           "tldr": "fix(radar): give the schedule a fixed UTC+2, so radar loads on Windows (#10855)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/77ae3db167f78be76046c6ead223c9402d6553ad"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "test: start child programs with the test's own Python in ten test files (#10853)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/f1e0875b6fb7afa29203d23c7755309e220fd79d"
         }
       ],
       "key": "stream"
     },
     {
-      "caption": "13 of 386 verdicts rest on a resolvable metric; the other 373 were graded from a sentinel that means no collector exists, and are NOT evidence. 978 hypotheses registered.",
+      "caption": "13 of 386 verdicts rest on a resolvable metric; the other 373 were graded from a sentinel that means no collector exists, and are NOT evidence. 979 hypotheses registered.",
       "key": "hypotheses",
       "label": "Hypotheses tested (grounded)",
       "value": "9 confirmed / 4 refuted",
