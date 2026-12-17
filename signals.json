@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "test(rea): close sandbox regression follow-ups (#10874)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/f48eea9bae98e2635120cf4160a1106dd1db3067"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(merge): recognise Codex's newer out-of-quota wording (#10836)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/2eda8c86011cecd25662e5365d4e48e5436a221d"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "test: start child programs with the test's own Python in ten test files (#10853)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/f1e0875b6fb7afa29203d23c7755309e220fd79d"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "security(grip-mcp-desktop): raise vite to 8.4.4 (floor ^8.3.7) to close the dev-server RCE",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/13e140860f632c7a046d77d4df07232c784835d0"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "115 changes / 7 days",
+      "value": "116 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
