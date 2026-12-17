@@ -1,11 +1,63 @@
 {
   "signals": [
     {
+      "items": [
+        {
+          "kind": "shipped",
+          "tldr": "fix(remotion): gen_music no longer crashes when the first note starts before zero (#10886)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/0c23165bfef81dd46cde0a80266c42edb5340dcf"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix(grip-web): declare that the page has no icon (#10884)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4c5c1102dde88b78d733dbcc94b4a25aacce3ded"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix(side-note): a background broly agent checks each side note, so the session keeps worki",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/df5e2ffcb3d2398a336bd78c91610121e2b0ce4b"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix(autonomous-mode): the state can be saved a second time on Windows (GRIP#8777) (#10745)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4af875827a446d66dc952ce86433409baab2c3e2"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix: leave GRIP's commands in settings.json plain on Windows (GRIP#10678) (#10872)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/8593602d28f9ca3f99a933828f13d754b8aa2460"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix(hooks): the context hook's path tests take a path with backslashes on Windows (GRIP#68",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/2f0e4609d8546aa12eb0abdb445ca5486617141e"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix(relay): the transcript size check looks in the folder Claude Code files a relay sessio",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/0fe53b296986b630985267607582c24057f02aca"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix(tests): the lexicon probe's link test runs on Windows through a linked folder (GRIP#10",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/8200517ac90d74a78d9760ca1f9750744a014570"
+        }
+      ],
+      "key": "stream"
+    },
+    {
       "caption": "13 of 387 verdicts rest on a resolvable metric; the other 374 were graded from a sentinel that means no collector exists, and are NOT evidence. 981 hypotheses registered.",
       "key": "hypotheses",
       "label": "Hypotheses tested (grounded)",
       "value": "9 confirmed / 4 refuted",
       "verify": "python lib/hypothesis_engine.py status"
+    },
+    {
+      "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
+      "key": "velocity",
+      "label": "Shipping velocity",
+      "value": "129 changes / 7 days",
+      "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
       "caption": "Every consequential decision — the what / why / how / believed-when — signed and replayable",
