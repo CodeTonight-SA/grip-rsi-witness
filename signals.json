@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(rea): close sandbox and approval follow-ups (#10844)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/225ca99366fcc146969b2e9841e1551e0c65ba3b"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(rea): add approval prompts and isolated research launches (#10842)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/0d326730258e5a25a0665762ec7dbbaf4fd4e4f3"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(connect): an error while settling a bill never costs the call's answer (#10829)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/35d2173a31a95d196fe139d1d84dc0d831267b17"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(connect): a count no call could bill is unknown, so the call keeps its answer (#10827)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4f344cd36181547b9ef4b2a5430a8a14d2f0c903"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "112 changes / 7 days",
+      "value": "113 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
