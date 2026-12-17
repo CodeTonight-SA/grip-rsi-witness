@@ -4,6 +4,16 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(relay): give each relay guest its own instructions and reply languages (#10867)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/d518edad313e59e8264d45e18a39f0256ad4e7fd"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix: make the settings repair work on Windows (#10863)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/f970e8be5de3ea85422ff9df7602dfc9f3717514"
+        },
+        {
+          "kind": "shipped",
           "tldr": "test: keep Python's own name table out of the code index's memory test (#10861)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/65a8a37c34f92a7340a9cebbed908fe624a41436"
         },
@@ -31,16 +41,6 @@
           "kind": "shipped",
           "tldr": "security(site): raise vite to 8.4.4 (floor ^8.3.7) to close the dev-server RCE alert (#108",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/a5a43e40f38bfbcc49f4de00ae3c665eab06c842"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(rea): close sandbox and approval follow-ups (#10844)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/225ca99366fcc146969b2e9841e1551e0c65ba3b"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(rea): add approval prompts and isolated research launches (#10842)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/0d326730258e5a25a0665762ec7dbbaf4fd4e4f3"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "114 changes / 7 days",
+      "value": "116 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
