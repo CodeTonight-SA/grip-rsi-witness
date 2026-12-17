@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "test: keep Python's own name table out of the code index's memory test (#10861)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/65a8a37c34f92a7340a9cebbed908fe624a41436"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix: start the hypothesis and RSI tools with GRIP's own Python (#10852)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/96f626da7123eaffaada57d99f836e4c8c2498a7"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "feat(rea): add approval prompts and isolated research launches (#10842)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/0d326730258e5a25a0665762ec7dbbaf4fd4e4f3"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(grip-channel): keep relay guests' WhatsApp messages out of Claude Code sessions (#1084",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/905133ef15d130fa53da93387957e1665aa965e9"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "117 changes / 7 days",
+      "value": "118 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
