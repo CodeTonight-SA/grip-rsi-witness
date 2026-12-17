@@ -4,6 +4,16 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "security(grip-mcp-desktop): raise vite to 8.4.4 (floor ^8.3.7) to close the dev-server RCE",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/13e140860f632c7a046d77d4df07232c784835d0"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "security(site): raise vite to 8.4.4 (floor ^8.3.7) to close the dev-server RCE alert (#108",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/a5a43e40f38bfbcc49f4de00ae3c665eab06c842"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(rea): close sandbox and approval follow-ups (#10844)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/225ca99366fcc146969b2e9841e1551e0c65ba3b"
         },
@@ -31,16 +41,6 @@
           "kind": "shipped",
           "tldr": "fix: GRIP Eyes' signed build copies main's sources from the top of the checkout (#10832)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/7f94ae0603c9ce6b9d7056effd7289e733e9ecda"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(relay): label every relay WhatsApp message as GRIP's (#10830)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/57a036f3898ddf1f27afbff3678bdec58292bb2f"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(connect): an error while settling a bill never costs the call's answer (#10829)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/35d2173a31a95d196fe139d1d84dc0d831267b17"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "113 changes / 7 days",
+      "value": "115 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
