@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "docs(designs): revive the managed safety core design as a checked-in draft (#10897)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/e7e71d02c224e6eb0de64432355ce76f7387602f"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(past-you-card): a shadow reading of whether a new decision contradicts an earlier one",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/5738981899ce9db38dea8e9236be9ca075210a8e"
         },
@@ -36,17 +41,12 @@
           "kind": "shipped",
           "tldr": "feat(kern): behaviour banks for 13 rules, accepted and audited against main (#10659)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/7d32c5c13c4655d14a5f058a152ad11bfdf489b3"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix: GRIP Eyes' export_sources refuses an empty, missing or stale source folder (#10890)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/d8cf686f08851e1bc1c8c1df1563f2df452b0cbb"
         }
       ],
       "key": "stream"
     },
     {
-      "caption": "13 of 387 verdicts rest on a resolvable metric; the other 374 were graded from a sentinel that means no collector exists, and are NOT evidence. 982 hypotheses registered.",
+      "caption": "13 of 387 verdicts rest on a resolvable metric; the other 374 were graded from a sentinel that means no collector exists, and are NOT evidence. 984 hypotheses registered.",
       "key": "hypotheses",
       "label": "Hypotheses tested (grounded)",
       "value": "9 confirmed / 4 refuted",
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "137 changes / 7 days",
+      "value": "138 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
