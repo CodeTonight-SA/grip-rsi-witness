@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(kono): add head-to-head recall harness (#10927)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/9ab64d9c2db0f16a3222ec7ec64a00af322b5669"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix: DeepSeek is prepaid per call, never a free seat (#10625)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/f35863c61f0e61695563909ca2c24d314756fc08"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "chore(gitignore): ignore the runtime leftovers that clutter the shared tree (#10898)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/07ada7f1d83a443dc52b60d0e92b2ad6d87eb451"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(seatbelt): cap the sandboxed build's CPU time like the seatbelt run (#10894)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/a2cb4dc1ec89f4f38eb91274e260ff41890c5990"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "140 changes / 7 days",
+      "value": "141 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
