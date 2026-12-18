@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(connect): a metered call never re-sends a refused pin through HAL's gateway (#10888)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/6db8f6a80acd39685eeea6d7d8fcdfdf91649792"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(kern): behaviour banks for 13 rules, accepted and audited against main (#10659)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/7d32c5c13c4655d14a5f058a152ad11bfdf489b3"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(autonomous-mode): the state can be saved a second time on Windows (GRIP#8777) (#10745)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/4af875827a446d66dc952ce86433409baab2c3e2"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix: leave GRIP's commands in settings.json plain on Windows (GRIP#10678) (#10872)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/8593602d28f9ca3f99a933828f13d754b8aa2460"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "131 changes / 7 days",
+      "value": "132 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
