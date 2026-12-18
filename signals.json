@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(kern): bank lint, and authoring refuses notation and repeated questions (#10945)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/7311b31f2b490883f8915e17f10a041a760a55ee"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(agora-tick): make the temp-file reaper work, and finish the GRIP#10253 follow-ups (#10",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/82823cee077d539803e29a5069ca09a3f572e643"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(hooks): prevent credential leaks from failed Bash commands (#10935)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/3e70423390ae724990f6beaff07e7d65b90e78a9"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "docs(rules): preserve provenance for negative existence claims (#10931)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/cd975437985afedac3e0c88089ecd8cb23ac56bd"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "152 changes / 7 days",
+      "value": "153 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
