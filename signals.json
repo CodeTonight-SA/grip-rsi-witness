@@ -4,43 +4,43 @@
       "items": [
         {
           "kind": "shipped",
-          "tldr": "feat(kern): bank lint, and authoring refuses notation and repeated questions (#10945)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/7311b31f2b490883f8915e17f10a041a760a55ee"
+          "tldr": "fix(launchers): never hand the paid Anthropic key to a harness (Step 5h) (#10904)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/3b295f85b9e1076210d71015ba0985405a561ccd"
         },
         {
           "kind": "shipped",
-          "tldr": "fix(agora-tick): make the temp-file reaper work, and finish the GRIP#10253 follow-ups (#10",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/82823cee077d539803e29a5069ca09a3f572e643"
+          "tldr": "fix: main is green again after the /browse skill (GRIP#8596) (#10998)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/49453c7ead0b2160babeb3705025d0d81cdd13d6"
         },
         {
           "kind": "shipped",
-          "tldr": "chore(hypotheses): record the evidence on H806 and H812 (#8511)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/8452d49650be914820830a590b523ed7351af76e"
+          "tldr": "feat(settings): hide GRIP's own AGENTS.md by a machine-local claudeMdExcludes entry (optio",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/036f3264bac1b51d5563de9e73c227d0051a7195"
         },
         {
           "kind": "shipped",
-          "tldr": "chore: remove /seatbelt and the getseatbelt package (#10956)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/0ec567d5a882727e3946afd540dbf1a07d251603"
+          "tldr": "feat(kern): support second-pass rule annex verification (#10926)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/9997920bbbf7815ccfead3c1d802c81e53451117"
         },
         {
           "kind": "shipped",
-          "tldr": "docs(finish): drop the /seatbelt step (#10957)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/331bb823e7597489ff66b0f35d4e641213dba777"
+          "tldr": "feat(ci): add sequential test batching (#10930)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/b136cdf1b394378245d4d9280890a3cec83ad73e"
         },
         {
           "kind": "shipped",
-          "tldr": "fix: migrate GRIP plugins to OpenCode V2 (#10887)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/bf00e0f54625df72fc2bb1b9a04947c8bce4d4ec"
+          "tldr": "fix(pip): route dependency operations through venv Python (#10937)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/f10539adbf8ae6c1050fef65d1c3631463816446"
         },
         {
           "kind": "shipped",
-          "tldr": "fix(grip-channel): redact third-party WhatsApp message bodies (#10950)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/9e62b488e2c9db11de2b863699aab42659f60a63"
+          "tldr": "feat(explainers): add sourced facts and copy checks (#10948)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/900ec0601e93c5e75929923679655a889d6238e8"
         },
         {
           "kind": "shipped",
-          "tldr": "fix(hooks): prevent credential leaks from failed Bash commands (#10935)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/3e70423390ae724990f6beaff07e7d65b90e78a9"
+          "tldr": "fix: Codex, Kiro and the browser helper read what GRIP writes on Windows (GRIP#10987) (#10",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/fef8b0608a1a1700c67151cc30bfabb8d44621d4"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "151 changes / 7 days",
+      "value": "161 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
