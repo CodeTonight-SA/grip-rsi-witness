@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(agora-tick): make the temp-file reaper work, and finish the GRIP#10253 follow-ups (#10",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/82823cee077d539803e29a5069ca09a3f572e643"
+        },
+        {
+          "kind": "shipped",
           "tldr": "chore(hypotheses): record the evidence on H806 and H812 (#8511)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/8452d49650be914820830a590b523ed7351af76e"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "docs(rules): preserve provenance for negative existence claims (#10931)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/cd975437985afedac3e0c88089ecd8cb23ac56bd"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "refactor(deps-audit): decompose requirements generation (#10936)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4f85131a8d197da2d4f0b0263bf5bd7486862dcb"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "151 changes / 7 days",
+      "value": "152 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
@@ -91,8 +91,8 @@
           "name": "/busy"
         },
         {
-          "desc": "Checks a GRIP web app's own production build in a sandboxed browser with getseat",
-          "name": "/seatbelt"
+          "desc": "Verifies a note offered by a Claude Code side agent claim by claim with read-onl",
+          "name": "/side-note"
         }
       ],
       "tip": "verify-canonical: trust origin/main + the live endpoint + an e2e probe — never a status label."
