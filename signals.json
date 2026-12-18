@@ -4,6 +4,21 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(heartbeat): run HAL's Jev pin check once a day (#8506)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/bdb676079c133d22b3f5efa6cc5e32f89700c883"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix: three side effects of this machine's AGENTS.md entry (GRIP#10563) (#11004)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/dec82bbd70beb343c52484660e7834191cc16060"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix(agora): a draft-time run never cancels the ready run (#10938)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/6c6fce4d659d047c222b91c47b91a1e372f6a6fa"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(launchers): never hand the paid Anthropic key to a harness (Step 5h) (#10904)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/3b295f85b9e1076210d71015ba0985405a561ccd"
         },
@@ -26,21 +41,6 @@
           "kind": "shipped",
           "tldr": "feat(ci): add sequential test batching (#10930)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/b136cdf1b394378245d4d9280890a3cec83ad73e"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(pip): route dependency operations through venv Python (#10937)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/f10539adbf8ae6c1050fef65d1c3631463816446"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(explainers): add sourced facts and copy checks (#10948)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/900ec0601e93c5e75929923679655a889d6238e8"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix: Codex, Kiro and the browser helper read what GRIP writes on Windows (GRIP#10987) (#10",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/fef8b0608a1a1700c67151cc30bfabb8d44621d4"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "161 changes / 7 days",
+      "value": "164 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
