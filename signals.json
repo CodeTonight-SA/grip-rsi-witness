@@ -4,6 +4,21 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(release): unblock the public GRIP build (#10891)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/0783913e2aa480399714acca7c7d664c6df6929f"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "chore(gitignore): ignore the runtime leftovers that clutter the shared tree (#10898)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/07ada7f1d83a443dc52b60d0e92b2ad6d87eb451"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix(seatbelt): cap the sandboxed build's CPU time like the seatbelt run (#10894)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/a2cb4dc1ec89f4f38eb91274e260ff41890c5990"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(connect): a metered call never re-sends a refused pin through HAL's gateway (#10888)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/6db8f6a80acd39685eeea6d7d8fcdfdf91649792"
         },
@@ -26,27 +41,12 @@
           "kind": "shipped",
           "tldr": "fix(remotion): gen_music no longer crashes when the first note starts before zero (#10886)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/0c23165bfef81dd46cde0a80266c42edb5340dcf"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(grip-web): declare that the page has no icon (#10884)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4c5c1102dde88b78d733dbcc94b4a25aacce3ded"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(side-note): a background broly agent checks each side note, so the session keeps worki",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/df5e2ffcb3d2398a336bd78c91610121e2b0ce4b"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(autonomous-mode): the state can be saved a second time on Windows (GRIP#8777) (#10745)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4af875827a446d66dc952ce86433409baab2c3e2"
         }
       ],
       "key": "stream"
     },
     {
-      "caption": "13 of 388 verdicts rest on a resolvable metric; the other 375 were graded from a sentinel that means no collector exists, and are NOT evidence. 981 hypotheses registered.",
+      "caption": "13 of 388 verdicts rest on a resolvable metric; the other 375 were graded from a sentinel that means no collector exists, and are NOT evidence. 982 hypotheses registered.",
       "key": "hypotheses",
       "label": "Hypotheses tested (grounded)",
       "value": "9 confirmed / 4 refuted",
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "132 changes / 7 days",
+      "value": "135 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
