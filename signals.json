@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "docs(kern): keep five unscored kernel drafts from session 78985 (#10896)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/9a2336e9f0930de5334c1b7fd0b90d853e4bb543"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(release): unblock the public GRIP build (#10891)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/0783913e2aa480399714acca7c7d664c6df6929f"
         },
@@ -36,17 +41,12 @@
           "kind": "shipped",
           "tldr": "fix: the knowledge-work hook averages only measured scores (#10889)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/f521ad293f0db8c2f8a84d60f0684bf2c3836bbf"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(remotion): gen_music no longer crashes when the first note starts before zero (#10886)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/0c23165bfef81dd46cde0a80266c42edb5340dcf"
         }
       ],
       "key": "stream"
     },
     {
-      "caption": "13 of 388 verdicts rest on a resolvable metric; the other 375 were graded from a sentinel that means no collector exists, and are NOT evidence. 982 hypotheses registered.",
+      "caption": "13 of 389 verdicts rest on a resolvable metric; the other 376 were graded from a sentinel that means no collector exists, and are NOT evidence. 982 hypotheses registered.",
       "key": "hypotheses",
       "label": "Hypotheses tested (grounded)",
       "value": "9 confirmed / 4 refuted",
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "135 changes / 7 days",
+      "value": "136 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {

@@ -158,6 +158,7 @@
   <section class="activity" id="activity">
     <div class="shead"><span class="dot"></span><span class="lbl">LIVE</span><span class="cnt">0 in flight</span></div>
     <div class="tower" id="tower">
+      <a class="wip-item shipped" data-key="https://github.com/CodeTonight-SA/GRIP/commit/9a2336e9f0930de5334c1b7fd0b90d853e4bb543" href="https://github.com/CodeTonight-SA/GRIP/commit/9a2336e9f0930de5334c1b7fd0b90d853e4bb543" target="_blank" rel="noopener"><span class="k">shipped</span><span class="txt">docs(kern): keep five unscored kernel drafts from session 78985 (#10896)</span></a>
       <a class="wip-item shipped" data-key="https://github.com/CodeTonight-SA/GRIP/commit/0783913e2aa480399714acca7c7d664c6df6929f" href="https://github.com/CodeTonight-SA/GRIP/commit/0783913e2aa480399714acca7c7d664c6df6929f" target="_blank" rel="noopener"><span class="k">shipped</span><span class="txt">fix(release): unblock the public GRIP build (#10891)</span></a>
       <a class="wip-item shipped" data-key="https://github.com/CodeTonight-SA/GRIP/commit/07ada7f1d83a443dc52b60d0e92b2ad6d87eb451" href="https://github.com/CodeTonight-SA/GRIP/commit/07ada7f1d83a443dc52b60d0e92b2ad6d87eb451" target="_blank" rel="noopener"><span class="k">shipped</span><span class="txt">chore(gitignore): ignore the runtime leftovers that clutter the shared tree (#10898)</span></a>
       <a class="wip-item shipped" data-key="https://github.com/CodeTonight-SA/GRIP/commit/a2cb4dc1ec89f4f38eb91274e260ff41890c5990" href="https://github.com/CodeTonight-SA/GRIP/commit/a2cb4dc1ec89f4f38eb91274e260ff41890c5990" target="_blank" rel="noopener"><span class="k">shipped</span><span class="txt">fix(seatbelt): cap the sandboxed build&#x27;s CPU time like the seatbelt run (#10894)</span></a>
@@ -165,7 +166,6 @@
       <a class="wip-item shipped" data-key="https://github.com/CodeTonight-SA/GRIP/commit/7d32c5c13c4655d14a5f058a152ad11bfdf489b3" href="https://github.com/CodeTonight-SA/GRIP/commit/7d32c5c13c4655d14a5f058a152ad11bfdf489b3" target="_blank" rel="noopener"><span class="k">shipped</span><span class="txt">feat(kern): behaviour banks for 13 rules, accepted and audited against main (#10659)</span></a>
       <a class="wip-item shipped" data-key="https://github.com/CodeTonight-SA/GRIP/commit/d8cf686f08851e1bc1c8c1df1563f2df452b0cbb" href="https://github.com/CodeTonight-SA/GRIP/commit/d8cf686f08851e1bc1c8c1df1563f2df452b0cbb" target="_blank" rel="noopener"><span class="k">shipped</span><span class="txt">fix: GRIP Eyes&#x27; export_sources refuses an empty, missing or stale source folder (#10890)</span></a>
       <a class="wip-item shipped" data-key="https://github.com/CodeTonight-SA/GRIP/commit/f521ad293f0db8c2f8a84d60f0684bf2c3836bbf" href="https://github.com/CodeTonight-SA/GRIP/commit/f521ad293f0db8c2f8a84d60f0684bf2c3836bbf" target="_blank" rel="noopener"><span class="k">shipped</span><span class="txt">fix: the knowledge-work hook averages only measured scores (#10889)</span></a>
-      <a class="wip-item shipped" data-key="https://github.com/CodeTonight-SA/GRIP/commit/0c23165bfef81dd46cde0a80266c42edb5340dcf" href="https://github.com/CodeTonight-SA/GRIP/commit/0c23165bfef81dd46cde0a80266c42edb5340dcf" target="_blank" rel="noopener"><span class="k">shipped</span><span class="txt">fix(remotion): gen_music no longer crashes when the first note starts before zero (#10886)</span></a>
     </div>
   </section>
   <main class="wrap">
@@ -179,12 +179,12 @@
     <div class="card">
       <div class="label">Hypotheses tested (grounded)</div>
       <div class="value">9 confirmed / 4 refuted</div>
-      <div class="caption">13 of 388 verdicts rest on a resolvable metric; the other 375 were graded from a sentinel that means no collector exists, and are NOT evidence. 982 hypotheses registered.</div>
+      <div class="caption">13 of 389 verdicts rest on a resolvable metric; the other 376 were graded from a sentinel that means no collector exists, and are NOT evidence. 982 hypotheses registered.</div>
       <div class="verify"><span class="vk">verify</span> <code>python lib/hypothesis_engine.py status</code></div>
     </div>
     <div class="card">
       <div class="label">Shipping velocity</div>
-      <div class="value">135 changes / 7 days</div>
+      <div class="value">136 changes / 7 days</div>
       <div class="caption">commits merged to main in the last week, not counting the bot&#x27;s automatic changelog entries</div>
       <div class="verify"><span class="vk">verify</span> <code>git log --oneline --since=&#x27;7 days ago&#x27; origin/main | grep -vc &#x27;chore(changelog): update for PR&#x27;</code></div>
     </div>
