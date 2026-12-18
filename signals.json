@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(grip-server): route the classifier through HAL's wire, and add a switch that turns th",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/340076e05914987be69d2d8a71c595885acf308d"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(heartbeat): run HAL's Jev pin check once a day (#8506)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/bdb676079c133d22b3f5efa6cc5e32f89700c883"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "feat(kern): support second-pass rule annex verification (#10926)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/9997920bbbf7815ccfead3c1d802c81e53451117"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(ci): add sequential test batching (#10930)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/b136cdf1b394378245d4d9280890a3cec83ad73e"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "164 changes / 7 days",
+      "value": "165 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
