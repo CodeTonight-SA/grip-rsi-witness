@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix: DeepSeek is prepaid per call, never a free seat (#10625)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/f35863c61f0e61695563909ca2c24d314756fc08"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(browse): the /browse skill, the dry run and the proving-ground record (PR3 of the /br",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/7e4a56f9fed153dc1f74e23f044c94b1083ab297"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(seatbelt): cap the sandboxed build's CPU time like the seatbelt run (#10894)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/a2cb4dc1ec89f4f38eb91274e260ff41890c5990"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(connect): a metered call never re-sends a refused pin through HAL's gateway (#10888)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/6db8f6a80acd39685eeea6d7d8fcdfdf91649792"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "139 changes / 7 days",
+      "value": "140 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
