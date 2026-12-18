@@ -4,6 +4,21 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(hooks): prevent credential leaks from failed Bash commands (#10935)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/3e70423390ae724990f6beaff07e7d65b90e78a9"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "docs(rules): preserve provenance for negative existence claims (#10931)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/cd975437985afedac3e0c88089ecd8cb23ac56bd"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "refactor(deps-audit): decompose requirements generation (#10936)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4f85131a8d197da2d4f0b0263bf5bd7486862dcb"
+        },
+        {
+          "kind": "shipped",
           "tldr": "docs(rate-limit): direct callers to mechanical classifier (#10932)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/a81964a77b043dd7cbf023cb014d9715b18a862e"
         },
@@ -26,21 +41,6 @@
           "kind": "shipped",
           "tldr": "feat(browse): the /browse skill, the dry run and the proving-ground record (PR3 of the /br",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/7e4a56f9fed153dc1f74e23f044c94b1083ab297"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "docs(designs): revive the managed safety core design as a checked-in draft (#10897)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/e7e71d02c224e6eb0de64432355ce76f7387602f"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(past-you-card): a shadow reading of whether a new decision contradicts an earlier one",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/5738981899ce9db38dea8e9236be9ca075210a8e"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "docs(kern): keep five unscored kernel drafts from session 78985 (#10896)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/9a2336e9f0930de5334c1b7fd0b90d853e4bb543"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "143 changes / 7 days",
+      "value": "146 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
