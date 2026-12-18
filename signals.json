@@ -4,6 +4,21 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "chore: remove /seatbelt and the getseatbelt package (#10956)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/0ec567d5a882727e3946afd540dbf1a07d251603"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "docs(finish): drop the /seatbelt step (#10957)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/331bb823e7597489ff66b0f35d4e641213dba777"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix: migrate GRIP plugins to OpenCode V2 (#10887)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/bf00e0f54625df72fc2bb1b9a04947c8bce4d4ec"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(grip-channel): redact third-party WhatsApp message bodies (#10950)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/9e62b488e2c9db11de2b863699aab42659f60a63"
         },
@@ -26,21 +41,6 @@
           "kind": "shipped",
           "tldr": "docs(rate-limit): direct callers to mechanical classifier (#10932)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/a81964a77b043dd7cbf023cb014d9715b18a862e"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(harness): preserve Codex profile trust state (#10933)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/42a83c9e9af269e4fbfe60ea7eb43f60c3f94f8c"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(kono): add head-to-head recall harness (#10927)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/9ab64d9c2db0f16a3222ec7ec64a00af322b5669"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix: DeepSeek is prepaid per call, never a free seat (#10625)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/f35863c61f0e61695563909ca2c24d314756fc08"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "147 changes / 7 days",
+      "value": "150 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
