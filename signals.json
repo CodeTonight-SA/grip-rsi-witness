@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "chore(hypotheses): record the evidence on H806 and H812 (#8511)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/8452d49650be914820830a590b523ed7351af76e"
+        },
+        {
+          "kind": "shipped",
           "tldr": "chore: remove /seatbelt and the getseatbelt package (#10956)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/0ec567d5a882727e3946afd540dbf1a07d251603"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "refactor(deps-audit): decompose requirements generation (#10936)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/4f85131a8d197da2d4f0b0263bf5bd7486862dcb"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "docs(rate-limit): direct callers to mechanical classifier (#10932)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/a81964a77b043dd7cbf023cb014d9715b18a862e"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "150 changes / 7 days",
+      "value": "151 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
