@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(skills): repair two skill headers Claude Code could not read, and teach the linter bot",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/06281a015bc0f56fc5723d8ae99e042eea752d76"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(grip-server): route the classifier through HAL's wire, and add a switch that turns th",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/340076e05914987be69d2d8a71c595885acf308d"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "feat(settings): hide GRIP's own AGENTS.md by a machine-local claudeMdExcludes entry (optio",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/036f3264bac1b51d5563de9e73c227d0051a7195"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(kern): support second-pass rule annex verification (#10926)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/9997920bbbf7815ccfead3c1d802c81e53451117"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "145 changes / 7 days",
+      "value": "146 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
