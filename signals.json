@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(radar): the list watch reads the whole post, not Gmail's preview (#11042)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4175a7d207629e9df473e53c6b8a89690b74cb13"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(grip-mcp-desktop): answer a forgotten MCP session with 404, so clients reconnect after",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/c4dd73719dd889ffc6010e0ce53a0b5342fb8430"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix: yolo mode and the isolation exemption can be renewed on Windows (GRIP#8777) (#10989)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/e64a85aa627360f6334ba951cc78a049fada40d9"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(git): the after-pull hook and the clone setup take a Python that answers, and quote it",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/296a745a0feae9a0c93743ee330e6faa0d6a60e6"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "142 changes / 7 days",
+      "value": "143 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
