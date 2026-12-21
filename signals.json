@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(grip-mcp-desktop): clean up closed MCP sessions, and document the Railway settings (#1",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/919bdb4e87e03b0d37332cf0a4c7426d81819b2d"
+        },
+        {
+          "kind": "shipped",
           "tldr": "feat(catalog): add Mistral 5, Gemini Helium, grok-4.20-multi-agent",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/2a7fa6bd793504f38061f3352085b6695eeac23f"
         },
@@ -31,11 +36,6 @@
           "kind": "shipped",
           "tldr": "test: two test files move the home on Windows and read UTF-8 (GRIP#10857) (#11030)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/f62d47424c8f33f567b60a8f2af00b78f695e357"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "chore(ci): Windows Black October runs on merged changes and on demand, not on every pull r",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/17ea7a2f68d6a93f5018075bafd5fc4b19ef1245"
         }
       ],
       "key": "stream"
@@ -51,7 +51,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "144 changes / 7 days",
+      "value": "145 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
