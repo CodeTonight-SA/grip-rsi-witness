@@ -36,11 +36,6 @@
           "kind": "shipped",
           "tldr": "chore(ci): Windows Black October runs on merged changes and on demand, not on every pull r",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/17ea7a2f68d6a93f5018075bafd5fc4b19ef1245"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(verification): a Windows recipe for the worked example, and the verifier test decodes ",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/49e8de76e4e07e19b2b6a4dcddad44560ba4d771"
         }
       ],
       "key": "stream"
