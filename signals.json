@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(audit): the silent-exception auditor sees hot paths and every file on Windows, and a t",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/02aa56c10142ddd3f030eaa05958df4e17b6ea61"
+        },
+        {
+          "kind": "shipped",
           "tldr": "security(grip-mcp-desktop): close open registration and put the write tools behind an allo",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/8ba8341ca72f968390987692900ba6f46a8e90da"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(agora): a draft-time run never cancels the ready run (#10938)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/6c6fce4d659d047c222b91c47b91a1e372f6a6fa"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(launchers): never hand the paid Anthropic key to a harness (Step 5h) (#10904)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/3b295f85b9e1076210d71015ba0985405a561ccd"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "141 changes / 7 days",
+      "value": "142 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
