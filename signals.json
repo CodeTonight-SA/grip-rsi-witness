@@ -4,6 +4,21 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "chore(ci): Windows Black October runs on merged changes and on demand, not on every pull r",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/17ea7a2f68d6a93f5018075bafd5fc4b19ef1245"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix(verification): a Windows recipe for the worked example, and the verifier test decodes ",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/49e8de76e4e07e19b2b6a4dcddad44560ba4d771"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix: yolo mode and the isolation exemption can be renewed on Windows (GRIP#8777) (#10989)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/e64a85aa627360f6334ba951cc78a049fada40d9"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(git): the after-pull hook and the clone setup take a Python that answers, and quote it",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/296a745a0feae9a0c93743ee330e6faa0d6a60e6"
         },
@@ -26,21 +41,6 @@
           "kind": "shipped",
           "tldr": "feat(meeting-minds): seat the minds, judges and advisors from a data file (#11018)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/2f716e043500bd69fea46547d8756897b40d775f"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(skills): repair two skill headers Claude Code could not read, and teach the linter bot",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/06281a015bc0f56fc5723d8ae99e042eea752d76"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(grip-server): route the classifier through HAL's wire, and add a switch that turns th",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/340076e05914987be69d2d8a71c595885acf308d"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(heartbeat): run HAL's Jev pin check once a day (#8506)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/bdb676079c133d22b3f5efa6cc5e32f89700c883"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "135 changes / 7 days",
+      "value": "138 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
