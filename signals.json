@@ -4,6 +4,16 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "docs(hal-provider-refresh): GRIP decides when the deep pass runs, on the watch's signal (#",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4d27a0fe237db2fe46d5b283418ee75464495a81"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "test: two test files move the home on Windows and read UTF-8 (GRIP#10857) (#11030)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/f62d47424c8f33f567b60a8f2af00b78f695e357"
+        },
+        {
+          "kind": "shipped",
           "tldr": "chore(ci): Windows Black October runs on merged changes and on demand, not on every pull r",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/17ea7a2f68d6a93f5018075bafd5fc4b19ef1245"
         },
@@ -31,16 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(audit): the silent-exception auditor sees hot paths and every file on Windows, and a t",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/02aa56c10142ddd3f030eaa05958df4e17b6ea61"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "security(grip-mcp-desktop): close open registration and put the write tools behind an allo",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/8ba8341ca72f968390987692900ba6f46a8e90da"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(meeting-minds): seat the minds, judges and advisors from a data file (#11018)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/2f716e043500bd69fea46547d8756897b40d775f"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "138 changes / 7 days",
+      "value": "140 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
