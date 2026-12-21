@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(catalog): add Mistral 5, Gemini Helium, grok-4.20-multi-agent",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/2a7fa6bd793504f38061f3352085b6695eeac23f"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(radar): the list watch reads the whole post, not Gmail's preview (#11042)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/4175a7d207629e9df473e53c6b8a89690b74cb13"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(verification): a Windows recipe for the worked example, and the verifier test decodes ",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/49e8de76e4e07e19b2b6a4dcddad44560ba4d771"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix: yolo mode and the isolation exemption can be renewed on Windows (GRIP#8777) (#10989)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/e64a85aa627360f6334ba951cc78a049fada40d9"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "143 changes / 7 days",
+      "value": "144 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
