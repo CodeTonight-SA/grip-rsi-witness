@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(git): the after-pull hook and the clone setup take a Python that answers, and quote it",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/296a745a0feae9a0c93743ee330e6faa0d6a60e6"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(relay): detect imperatives after leading vocatives (#10949)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/53934b55b8c1fe1dab896d1d47a1733a0ced0c60"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "feat(heartbeat): run HAL's Jev pin check once a day (#8506)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/bdb676079c133d22b3f5efa6cc5e32f89700c883"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix: three side effects of this machine's AGENTS.md entry (GRIP#10563) (#11004)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/dec82bbd70beb343c52484660e7834191cc16060"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "143 changes / 7 days",
+      "value": "137 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
