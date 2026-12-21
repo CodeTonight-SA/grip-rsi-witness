@@ -4,6 +4,16 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(grip-mcp-desktop): answer a forgotten MCP session with 404, so clients reconnect after",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/c4dd73719dd889ffc6010e0ce53a0b5342fb8430"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix(ci): Windows Black October runs on requirements.txt changes and weekly (GRIP#10995) (#",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/ee4c542baa815a46daaf3b18cb80e41fb9c6f5e8"
+        },
+        {
+          "kind": "shipped",
           "tldr": "docs(hal-provider-refresh): GRIP decides when the deep pass runs, on the watch's signal (#",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/4d27a0fe237db2fe46d5b283418ee75464495a81"
         },
@@ -31,16 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(git): the after-pull hook and the clone setup take a Python that answers, and quote it",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/296a745a0feae9a0c93743ee330e6faa0d6a60e6"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(relay): detect imperatives after leading vocatives (#10949)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/53934b55b8c1fe1dab896d1d47a1733a0ced0c60"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(audit): the silent-exception auditor sees hot paths and every file on Windows, and a t",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/02aa56c10142ddd3f030eaa05958df4e17b6ea61"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "140 changes / 7 days",
+      "value": "142 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
