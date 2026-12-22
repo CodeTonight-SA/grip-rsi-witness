@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "docs(rules): cool, calm and collected, the operator's composure doctrine (#11047)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4881c61899d674d26f8e057e9de6ef4b0fb87510"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(grip-mcp-desktop): clean up closed MCP sessions, and document the Railway settings (#1",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/919bdb4e87e03b0d37332cf0a4c7426d81819b2d"
         },
@@ -31,11 +36,6 @@
           "kind": "shipped",
           "tldr": "docs(hal-provider-refresh): GRIP decides when the deep pass runs, on the watch's signal (#",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/4d27a0fe237db2fe46d5b283418ee75464495a81"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "test: two test files move the home on Windows and read UTF-8 (GRIP#10857) (#11030)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/f62d47424c8f33f567b60a8f2af00b78f695e357"
         }
       ],
       "key": "stream"
@@ -51,7 +51,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "127 changes / 7 days",
+      "value": "128 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
