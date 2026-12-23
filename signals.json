@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(security): hono 4.13.23 to 4.13.26 in mcp-servers/grip-channel (#11072)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/e16f7e5f922d2544f4e6b4ca6579883fee5b50e1"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(security): hono 4.13.22 to 4.13.26 in mcp-servers/hal-mcp (#11070)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/1501c31fe383485fefceb2d742b3ab4b8052f1a7"
         },
@@ -31,11 +36,6 @@
           "kind": "shipped",
           "tldr": "fix(hooks-configurator): the settings write and read wait for a busy file, and the file ke",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/bcbbecf20047e1b415ec998b2210a7ec939518ba"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "docs(rules): cool, calm and collected, the operator's composure doctrine (#11047)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4881c61899d674d26f8e057e9de6ef4b0fb87510"
         }
       ],
       "key": "stream"
@@ -51,7 +51,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "107 changes / 7 days",
+      "value": "108 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
