@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(security): transformers 5.13.1 to 5.25.0 in research/jspace-gridlm-probe (#11065)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/ad798356e3c5ca363b48e8e8b74f588fb6dab34d"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(security): hono 4.13.23 to 4.13.26 in mcp-servers/twitter (#11074)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/34cddbd32803e635d56780221a41ae4ea6bad7a7"
         },
@@ -31,11 +36,6 @@
           "kind": "shipped",
           "tldr": "test(git): the after-pull scripts take the venv first and leak nothing of the resolver, an",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/067a74b3138016952b3137fe0dcc0b678d9a974b"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(silent-exception-audit): a data-critical label is the text that its pattern matched, w",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/6b4e13599ada25055ee65a8bec0bad937963e6b0"
         }
       ],
       "key": "stream"
