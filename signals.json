@@ -4,6 +4,21 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "test(git): the after-pull scripts take the venv first and leak nothing of the resolver, an",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/067a74b3138016952b3137fe0dcc0b678d9a974b"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix(silent-exception-audit): a data-critical label is the text that its pattern matched, w",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/6b4e13599ada25055ee65a8bec0bad937963e6b0"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix(hooks-configurator): the settings write and read wait for a busy file, and the file ke",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/bcbbecf20047e1b415ec998b2210a7ec939518ba"
+        },
+        {
+          "kind": "shipped",
           "tldr": "docs(rules): cool, calm and collected, the operator's composure doctrine (#11047)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/4881c61899d674d26f8e057e9de6ef4b0fb87510"
         },
@@ -16,26 +31,6 @@
           "kind": "shipped",
           "tldr": "feat(catalog): add Mistral 5, Gemini Helium, grok-4.20-multi-agent",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/2a7fa6bd793504f38061f3352085b6695eeac23f"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(radar): the list watch reads the whole post, not Gmail's preview (#11042)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4175a7d207629e9df473e53c6b8a89690b74cb13"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(grip-mcp-desktop): answer a forgotten MCP session with 404, so clients reconnect after",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/c4dd73719dd889ffc6010e0ce53a0b5342fb8430"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(ci): Windows Black October runs on requirements.txt changes and weekly (GRIP#10995) (#",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/ee4c542baa815a46daaf3b18cb80e41fb9c6f5e8"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "docs(hal-provider-refresh): GRIP decides when the deep pass runs, on the watch's signal (#",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4d27a0fe237db2fe46d5b283418ee75464495a81"
         }
       ],
       "key": "stream"
@@ -51,7 +46,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "127 changes / 7 days",
+      "value": "108 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
@@ -90,7 +85,7 @@
           "name": "/side-note"
         }
       ],
-      "tip": "Everything is a shim; AI is a syscall — one stable boundary, provider-swappable underneath."
+      "tip": "Rate-limited never blocks: a transient 429 is a retry/failover signal, not a halt."
     }
   ]
 }
