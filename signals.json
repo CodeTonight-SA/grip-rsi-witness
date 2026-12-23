@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(security): parse5 7.3.0 to 8.1.1 in apps/grip-web via jsdom 25 to 31 (MAJOR BUMP) (#11",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/758ecae725c667bf657642e0e3de6f759955816c"
+        },
+        {
+          "kind": "shipped",
           "tldr": "test(git): the after-pull scripts take the venv first and leak nothing of the resolver, an",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/067a74b3138016952b3137fe0dcc0b678d9a974b"
         },
@@ -26,11 +31,6 @@
           "kind": "shipped",
           "tldr": "fix(grip-mcp-desktop): clean up closed MCP sessions, and document the Railway settings (#1",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/919bdb4e87e03b0d37332cf0a4c7426d81819b2d"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(catalog): add Mistral 5, Gemini Helium, grok-4.20-multi-agent",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/2a7fa6bd793504f38061f3352085b6695eeac23f"
         }
       ],
       "key": "stream"
@@ -46,7 +46,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "107 changes / 7 days",
+      "value": "106 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
