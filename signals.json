@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(security): hono 4.13.23 to 4.13.26 in mcp-servers/twitter (#11074)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/34cddbd32803e635d56780221a41ae4ea6bad7a7"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(security): hono 4.13.23 to 4.13.26 in mcp-servers/grip-channel (#11072)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/e16f7e5f922d2544f4e6b4ca6579883fee5b50e1"
         },
@@ -31,11 +36,6 @@
           "kind": "shipped",
           "tldr": "fix(silent-exception-audit): a data-critical label is the text that its pattern matched, w",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/6b4e13599ada25055ee65a8bec0bad937963e6b0"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(hooks-configurator): the settings write and read wait for a busy file, and the file ke",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/bcbbecf20047e1b415ec998b2210a7ec939518ba"
         }
       ],
       "key": "stream"
@@ -51,7 +51,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "108 changes / 7 days",
+      "value": "107 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
