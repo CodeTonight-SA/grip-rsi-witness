@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "A flag in another spelling is still the flag (#11107)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/282b6820e51cf8a158710bb11adb0d5b9acb3ab6"
+        },
+        {
+          "kind": "shipped",
           "tldr": "The 3-SAT crossover figure names the problem it is for (#11104)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/9182f964ec63c04aa97fbf5f9c2b9d39bb050285"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "GRIP's safety gates in Codex, OpenCode and Antigravity CLI (#11092)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/4c6afc46ab13e63c674acff8fd798ae606aef53b"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(security): axios 1.20.0 to 1.23.0 in mcp-servers/grip-mcp-desktop (#11087)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/cb52104a546fdb3a0bc7d55d9db543516c3bf3e2"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "97 changes / 7 days",
+      "value": "98 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
