@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "GRIP's safety gates in Codex, OpenCode and Antigravity CLI (#11092)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4c6afc46ab13e63c674acff8fd798ae606aef53b"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(security): axios 1.20.0 to 1.23.0 in mcp-servers/grip-mcp-desktop (#11087)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/cb52104a546fdb3a0bc7d55d9db543516c3bf3e2"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(security): transformers 5.13.1 to 5.25.0 in research/jspace-gridlm-probe (#11065)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/ad798356e3c5ca363b48e8e8b74f588fb6dab34d"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(security): hono 4.13.23 to 4.13.26 in mcp-servers/twitter (#11074)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/34cddbd32803e635d56780221a41ae4ea6bad7a7"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "92 changes / 7 days",
+      "value": "93 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
