@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(security): hono 4.13.22 to 4.13.26 in mcp-servers/grip-mcp-web (#11071)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/5c5edbcbdc8e055ec4be02e7f24a15a679ed0d12"
+        },
+        {
+          "kind": "shipped",
           "tldr": "GPT-6.3 Astra as GRIP's main model, on the ChatGPT subscription (#11082)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/8a356df0b2b71a736c289daf652ca000f250e52a"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(security): hono 4.13.22 to 4.13.26 in mcp-servers/grip-mcp-desktop (#11069)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/4d66ec7708f7d73024721fef25bc531d51c26896"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(security): parse5 7.3.0 to 8.1.1 in apps/grip-web via jsdom 25 to 31 (MAJOR BUMP) (#11",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/758ecae725c667bf657642e0e3de6f759955816c"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "94 changes / 7 days",
+      "value": "95 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
