@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(security): axios 1.20.0 to 1.23.0 in mcp-servers/grip-mcp-desktop (#11087)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/cb52104a546fdb3a0bc7d55d9db543516c3bf3e2"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(security): postcss-selector-parser 7.1.6 to 7.2.1 in remotion/grip-explainers (#11068)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/75233e01fe5db76117e312156c164abf5e3be631"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(security): hono 4.13.23 to 4.13.26 in mcp-servers/twitter (#11074)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/34cddbd32803e635d56780221a41ae4ea6bad7a7"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(security): hono 4.13.23 to 4.13.26 in mcp-servers/grip-channel (#11072)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/e16f7e5f922d2544f4e6b4ca6579883fee5b50e1"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "95 changes / 7 days",
+      "value": "96 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
