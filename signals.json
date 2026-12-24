@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "A quality refusal that carries the better code (#11100)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/0e17e30f3017f52d7cadbeced149f154c25ea372"
+        },
+        {
+          "kind": "shipped",
           "tldr": "A safety proof works on a copy of what it borrows (#11098)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/b9c89d0af256a7f36714b8f9ec9727d0887f0f4e"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(security): hono 4.13.23 to 4.13.26 in mcp-servers/grip-apps (#11073)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/5507264b4f90fb3c79220728f2983aa450544dcd"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(security): hono 4.13.22 to 4.13.26 in mcp-servers/grip-mcp-web (#11071)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/5c5edbcbdc8e055ec4be02e7f24a15a679ed0d12"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "94 changes / 7 days",
+      "value": "95 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
