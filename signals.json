@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "A quick safety proof for Hermes that leaves nothing behind (#11096)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/13fb0e367292f2285cadb7aea270e2054a01d008"
+        },
+        {
+          "kind": "shipped",
           "tldr": "GRIP's safety gates in nine more harnesses (#11094)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/085bb94c983dd9e17ac68c604065f0e768a39411"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "GPT-6.3 Astra as GRIP's main model, on the ChatGPT subscription (#11082)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/8a356df0b2b71a736c289daf652ca000f250e52a"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "feat(models): catalogue Claude Opus 5.6 and Sonnet 5.6, and run them at the right effort (",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/be2dd46a2ca807067b96adde1a6a1ed9de6d6e48"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "94 changes / 7 days",
+      "value": "95 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
