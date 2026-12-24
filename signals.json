@@ -4,6 +4,16 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(security): postcss-selector-parser 7.1.6 to 7.2.1 in remotion/grip-explainers (#11068)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/75233e01fe5db76117e312156c164abf5e3be631"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "fix(security): hono 4.13.23 to 4.13.26 in mcp-servers/grip-apps (#11073)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/5507264b4f90fb3c79220728f2983aa450544dcd"
+        },
+        {
+          "kind": "shipped",
           "tldr": "fix(security): hono 4.13.22 to 4.13.26 in mcp-servers/grip-mcp-web (#11071)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/5c5edbcbdc8e055ec4be02e7f24a15a679ed0d12"
         },
@@ -31,16 +41,6 @@
           "kind": "shipped",
           "tldr": "fix(security): hono 4.13.23 to 4.13.26 in mcp-servers/grip-channel (#11072)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/e16f7e5f922d2544f4e6b4ca6579883fee5b50e1"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(security): hono 4.13.22 to 4.13.26 in mcp-servers/hal-mcp (#11070)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/1501c31fe383485fefceb2d742b3ab4b8052f1a7"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(security): hono 4.13.22 to 4.13.26 in mcp-servers/grip-mcp-desktop (#11069)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4d66ec7708f7d73024721fef25bc531d51c26896"
         }
       ],
       "key": "stream"
