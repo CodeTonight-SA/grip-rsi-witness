@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "GRIP's safety gates in nine more harnesses (#11094)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/085bb94c983dd9e17ac68c604065f0e768a39411"
+        },
+        {
+          "kind": "shipped",
           "tldr": "GRIP's safety gates in Codex, OpenCode and Antigravity CLI (#11092)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/4c6afc46ab13e63c674acff8fd798ae606aef53b"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "feat(models): catalogue Claude Opus 5.6 and Sonnet 5.6, and run them at the right effort (",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/be2dd46a2ca807067b96adde1a6a1ed9de6d6e48"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(security): transformers 5.13.1 to 5.25.0 in research/jspace-gridlm-probe (#11065)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/ad798356e3c5ca363b48e8e8b74f588fb6dab34d"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "93 changes / 7 days",
+      "value": "94 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
