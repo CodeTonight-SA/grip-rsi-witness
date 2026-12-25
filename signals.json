@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "Each hard policy has one declared place, and the test says so (#11125)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/8d83e8a3b66b20ea3a21f9df18427cfd3a742b1a"
+        },
+        {
+          "kind": "shipped",
           "tldr": "A test holds the headless gate's numbers to the registry (#11122)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/786746a5ca865c79f482d36955261c1a840e9ddd"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "The 3-SAT crossover figure names the problem it is for (#11104)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/9182f964ec63c04aa97fbf5f9c2b9d39bb050285"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "Only the operator starts a harness without its hooks (#11101)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/1e4ff55c92441fdc3a9ad5b133e4ccaaa2bbe78b"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "62 changes / 7 days",
+      "value": "63 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
