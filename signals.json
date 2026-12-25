@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "The guide states the minimum guard, and a test holds its numbers and names (#11134)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/d5370297de77b1ac22a01e53ab39af81715c1a37"
+        },
+        {
+          "kind": "shipped",
           "tldr": "Measure which hard-classed hooks can actually refuse a call (#11130)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/c1fefa61f04e2eccd28d2dbf96b5859b8921107d"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "One way to run the gates outside Claude Code, not two (#11115)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/dff5b8af5cf05e8be51aa71add0bee286c668fef"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "fix(security): axios 1.20.0 to 1.23.0 in mcp-servers/grip-channel (#11086)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/a59190040244b7cc184faf3502d17c094139c896"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "51 changes / 7 days",
+      "value": "52 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
