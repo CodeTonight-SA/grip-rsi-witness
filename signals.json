@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "fix(security): axios 1.20.0 to 1.23.0 in mcp-servers/grip-channel (#11086)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/a59190040244b7cc184faf3502d17c094139c896"
+        },
+        {
+          "kind": "shipped",
           "tldr": "The scaling test takes the fastest of three timings (#11111)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/7cee4e0d129c405af2bb1a5e0014cb6eade8aedc"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "A quick safety proof for Hermes that leaves nothing behind (#11096)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/13fb0e367292f2285cadb7aea270e2054a01d008"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "GRIP's safety gates in nine more harnesses (#11094)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/085bb94c983dd9e17ac68c604065f0e768a39411"
         }
       ],
       "key": "stream"
