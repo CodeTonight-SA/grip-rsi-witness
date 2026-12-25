@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "A test holds the headless gate's numbers to the registry (#11122)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/786746a5ca865c79f482d36955261c1a840e9ddd"
+        },
+        {
+          "kind": "shipped",
           "tldr": "The headless gate's words give the counted breakdown (#11120)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/cc44ca60049cfdca8fc986c14acff93e8852a700"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "Only the operator starts a harness without its hooks (#11101)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/1e4ff55c92441fdc3a9ad5b133e4ccaaa2bbe78b"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "A quality refusal that carries the better code (#11100)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/0e17e30f3017f52d7cadbeced149f154c25ea372"
         }
       ],
       "key": "stream"
