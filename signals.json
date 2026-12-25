@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "The headless gate's words give the counted breakdown (#11120)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/cc44ca60049cfdca8fc986c14acff93e8852a700"
+        },
+        {
+          "kind": "shipped",
           "tldr": "One way to run the gates outside Claude Code, not two (#11115)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/dff5b8af5cf05e8be51aa71add0bee286c668fef"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "A quality refusal that carries the better code (#11100)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/0e17e30f3017f52d7cadbeced149f154c25ea372"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "A safety proof works on a copy of what it borrows (#11098)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/b9c89d0af256a7f36714b8f9ec9727d0887f0f4e"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "72 changes / 7 days",
+      "value": "70 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
