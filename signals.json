@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "The scaling test takes the fastest of three timings (#11111)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/7cee4e0d129c405af2bb1a5e0014cb6eade8aedc"
+        },
+        {
+          "kind": "shipped",
           "tldr": "A flag in another spelling is still the flag (#11107)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/282b6820e51cf8a158710bb11adb0d5b9acb3ab6"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "GRIP's safety gates in nine more harnesses (#11094)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/085bb94c983dd9e17ac68c604065f0e768a39411"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "GRIP's safety gates in Codex, OpenCode and Antigravity CLI (#11092)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4c6afc46ab13e63c674acff8fd798ae606aef53b"
         }
       ],
       "key": "stream"
