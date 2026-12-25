@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "The guard's proof plays a forbidden subagent dispatch in the real program (#11131)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/428d9109418fd6026371f63448ff45350204063f"
+        },
+        {
+          "kind": "shipped",
           "tldr": "A subagent dispatch is judged in eight more harnesses (#11127)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/9129e089522650c626fa9bf27108749e24c30675"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "The scaling test takes the fastest of three timings (#11111)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/7cee4e0d129c405af2bb1a5e0014cb6eade8aedc"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "A flag in another spelling is still the flag (#11107)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/282b6820e51cf8a158710bb11adb0d5b9acb3ab6"
         }
       ],
       "key": "stream"
