@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "A subagent dispatch is judged in eight more harnesses (#11127)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/9129e089522650c626fa9bf27108749e24c30675"
+        },
+        {
+          "kind": "shipped",
           "tldr": "Each hard policy has one declared place, and the test says so (#11125)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/8d83e8a3b66b20ea3a21f9df18427cfd3a742b1a"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "A flag in another spelling is still the flag (#11107)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/282b6820e51cf8a158710bb11adb0d5b9acb3ab6"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "The 3-SAT crossover figure names the problem it is for (#11104)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/9182f964ec63c04aa97fbf5f9c2b9d39bb050285"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "63 changes / 7 days",
+      "value": "64 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
