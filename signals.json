@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "A gate's advice reaches the model through GRIP's own plugins in four more harnesses (#1114",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/b90fe9af37ff050c361a1bb648eda9e1c37bc7f3"
+        },
+        {
+          "kind": "shipped",
           "tldr": "The always-on tick reports a harness whose guard proof failed or is degraded (#11146)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/7167cac4e76d4a17deb4b85adbf035c402bdc797"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "The guard's proof plays a forbidden subagent dispatch in the real program (#11131)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/428d9109418fd6026371f63448ff45350204063f"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "A subagent dispatch is judged in eight more harnesses (#11127)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/9129e089522650c626fa9bf27108749e24c30675"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "56 changes / 7 days",
+      "value": "57 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
