@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "A gate's advice reaches the model in Gemini CLI, from a hook that runs when the call has e",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/0cbae62920b03266d9ae7540cf5df1a0ea71b7bb"
+        },
+        {
+          "kind": "shipped",
           "tldr": "A gate's advice reaches the model through GRIP's own plugins in four more harnesses (#1114",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/b90fe9af37ff050c361a1bb648eda9e1c37bc7f3"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "Measure which hard-classed hooks can actually refuse a call (#11130)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/c1fefa61f04e2eccd28d2dbf96b5859b8921107d"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "The guard's proof plays a forbidden subagent dispatch in the real program (#11131)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/428d9109418fd6026371f63448ff45350204063f"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "57 changes / 7 days",
+      "value": "58 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
