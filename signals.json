@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "The egress gate runs in five more harnesses, read from each one's own transcript (#11153)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/eec66156ee431c8f9e9c0c7bd8d3f9d1ce58e773"
+        },
+        {
+          "kind": "shipped",
           "tldr": "A gate's advice reaches the model in Gemini CLI, from a hook that runs when the call has e",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/0cbae62920b03266d9ae7540cf5df1a0ea71b7bb"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "The guide states the minimum guard, and a test holds its numbers and names (#11134)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/d5370297de77b1ac22a01e53ab39af81715c1a37"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "Measure which hard-classed hooks can actually refuse a call (#11130)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/c1fefa61f04e2eccd28d2dbf96b5859b8921107d"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "58 changes / 7 days",
+      "value": "59 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
@@ -95,7 +95,7 @@
           "name": "/side-note"
         }
       ],
-      "tip": "A green test that cannot fail is not a check: prove it goes red before you trust it passes."
+      "tip": "Declared input must reach the actor — an accepted flag nothing reads is a lie about influence."
     }
   ]
 }
