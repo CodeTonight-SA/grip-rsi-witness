@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "The design-principle gates are held in all twelve harnesses (#11136)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/d3d3ccc1de4e7129e9436991140158ae01dc315c"
+        },
+        {
+          "kind": "shipped",
           "tldr": "The guide states the minimum guard, and a test holds its numbers and names (#11134)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/d5370297de77b1ac22a01e53ab39af81715c1a37"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "The headless gate's words give the counted breakdown (#11120)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/cc44ca60049cfdca8fc986c14acff93e8852a700"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "One way to run the gates outside Claude Code, not two (#11115)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/dff5b8af5cf05e8be51aa71add0bee286c668fef"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "52 changes / 7 days",
+      "value": "53 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
