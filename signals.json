@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "The workflow gate passes a budget that a loop reads once, and counts vars and locals as wa",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/d340d43d4f65fb49657f1bfd79ab0be0518339f9"
+        },
+        {
+          "kind": "shipped",
           "tldr": "The workflow gate runs in two more harnesses, each asked for its cap where its own tool de",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/a9b3c19e093ca0fc9b20b962ed1f13ad7712a239"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "The always-on tick reports a harness whose guard proof failed or is degraded (#11146)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/7167cac4e76d4a17deb4b85adbf035c402bdc797"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "Advice reaches the model in two more harnesses, and the proof holds advice and an unmeasur",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/2c90b436429088f89ec244acac475d45b23e5a5e"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "62 changes / 7 days",
+      "value": "63 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
