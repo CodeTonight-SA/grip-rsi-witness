@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "The question gate runs in four more harnesses, each asked only for what its tool can carry",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/d88e5539690a95956f348d0357ab4d4a63e0b280"
+        },
+        {
+          "kind": "shipped",
           "tldr": "The egress gate runs in five more harnesses, read from each one's own transcript (#11153)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/eec66156ee431c8f9e9c0c7bd8d3f9d1ce58e773"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "The design-principle gates are held in all twelve harnesses (#11136)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/d3d3ccc1de4e7129e9436991140158ae01dc315c"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "The guide states the minimum guard, and a test holds its numbers and names (#11134)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/d5370297de77b1ac22a01e53ab39af81715c1a37"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "59 changes / 7 days",
+      "value": "60 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
