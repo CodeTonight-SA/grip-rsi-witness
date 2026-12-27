@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "The gate that guards a Claude plan against a fan-out judges every harness (#11167)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/c64a16cca32f37efc9e8dcd5adc9b884cf427f74"
+        },
+        {
+          "kind": "shipped",
           "tldr": "chore(ocf): add lossless context ledger checker (#10951)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/44694a1234b69aec8046433732dac72b13421162"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "The egress gate runs in five more harnesses, read from each one's own transcript (#11153)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/eec66156ee431c8f9e9c0c7bd8d3f9d1ce58e773"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "A gate's advice reaches the model in Gemini CLI, from a hook that runs when the call has e",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/0cbae62920b03266d9ae7540cf5df1a0ea71b7bb"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "65 changes / 7 days",
+      "value": "66 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
