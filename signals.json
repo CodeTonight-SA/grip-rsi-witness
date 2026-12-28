@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "The confidence gate's refusal says why, in every harness (#11182)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/934b40a85cc6b061eb0cdcc077b7280404397a60"
+        },
+        {
+          "kind": "shipped",
           "tldr": "A commit or a gh post written with the program's own options is read by the gates that che",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/0103c22ce26f2baf315dac4fa2d8a9eb93c56de4"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "The dispatch gate judges every tool that tells an agent a text, in four more harnesses (#1",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/df42f5046efc02edd12b5909e5145f42e0f4ad91"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "The workflow gate passes a budget that a loop reads once, and counts vars and locals as wa",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/d340d43d4f65fb49657f1bfd79ab0be0518339f9"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "64 changes / 7 days",
+      "value": "65 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
