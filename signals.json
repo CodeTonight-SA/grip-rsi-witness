@@ -4,6 +4,16 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "A commit or a gh post written with the program's own options is read by the gates that che",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/0103c22ce26f2baf315dac4fa2d8a9eb93c56de4"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "The git gates' reader takes time that grows with a command's length (#11179)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/2153d145ed2143a4bd0445557ba7b72248946e9c"
+        },
+        {
+          "kind": "shipped",
           "tldr": "chore(agents): effort levels from the test of 2026-12-28 (#11175)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/4c1f58eb1d27419beb296c17a7ff4ae1ec32667f"
         },
@@ -31,16 +41,6 @@
           "kind": "shipped",
           "tldr": "The workflow gate passes a budget that a loop reads once, and counts vars and locals as wa",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/d340d43d4f65fb49657f1bfd79ab0be0518339f9"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "The workflow gate runs in two more harnesses, each asked for its cap where its own tool de",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/a9b3c19e093ca0fc9b20b962ed1f13ad7712a239"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "Six gates load their code from the folder beside them, never from the home folder (#11158)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/d679f9705f74f4986378191ac2ab2323183e7960"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "62 changes / 7 days",
+      "value": "64 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
