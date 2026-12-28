@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "The publishing gates read a gh command with an option before its noun (#11184)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/d12e6379e3bad82cca5360d0be35681f38c61454"
+        },
+        {
+          "kind": "shipped",
           "tldr": "The confidence gate's refusal says why, in every harness (#11182)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/934b40a85cc6b061eb0cdcc077b7280404397a60"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "chore(ocf): add lossless context ledger checker (#10951)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/44694a1234b69aec8046433732dac72b13421162"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "The dispatch gate judges every tool that tells an agent a text, in four more harnesses (#1",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/df42f5046efc02edd12b5909e5145f42e0f4ad91"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "65 changes / 7 days",
+      "value": "63 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
