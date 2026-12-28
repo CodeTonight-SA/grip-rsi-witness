@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "The push gate reads a push of HEAD, of every branch, and of main by another spelling (#111",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/a030e5d7315acf45f98f6f8728cded1ccc6ff6af"
+        },
+        {
+          "kind": "shipped",
           "tldr": "The gates read a command that is handed to another shell (#11189)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/087c6173235971f4f6d6db2707126caf66f00a78"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "The confidence gate's refusal says why, in every harness (#11182)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/934b40a85cc6b061eb0cdcc077b7280404397a60"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "A commit or a gh post written with the program's own options is read by the gates that che",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/0103c22ce26f2baf315dac4fa2d8a9eb93c56de4"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "60 changes / 7 days",
+      "value": "61 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
@@ -95,7 +95,7 @@
           "name": "/side-note"
         }
       ],
-      "tip": "The shared tree is not canonical: resolve any decision-gating read against origin/main."
+      "tip": "A negative claim is only as strong as the search behind it — name the scopes you checked."
     }
   ]
 }
