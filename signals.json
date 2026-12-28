@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "The Bash gates read a command between quoted strings, on a continued line and after a comm",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/55992319aa662c9166c19a3d7ebc68ad9d31f654"
+        },
+        {
+          "kind": "shipped",
           "tldr": "The publishing gates read a gh command with an option before its noun (#11184)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/d12e6379e3bad82cca5360d0be35681f38c61454"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "The gate that guards a Claude plan against a fan-out judges every harness (#11167)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/c64a16cca32f37efc9e8dcd5adc9b884cf427f74"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "chore(ocf): add lossless context ledger checker (#10951)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/44694a1234b69aec8046433732dac72b13421162"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "63 changes / 7 days",
+      "value": "64 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
