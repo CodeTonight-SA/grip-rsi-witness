@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "Security: raise node-forge to 1.6.0 in apps/grip-mobile (Dependabot #943, #942, #941) (#11",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4b7c0f6b361f63f660c017b776a90ae3708d8790"
+        },
+        {
+          "kind": "shipped",
           "tldr": "The push gate reads a push of HEAD, of every branch, and of main by another spelling (#111",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/a030e5d7315acf45f98f6f8728cded1ccc6ff6af"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "The publishing gates read a gh command with an option before its noun (#11184)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/d12e6379e3bad82cca5360d0be35681f38c61454"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "The confidence gate's refusal says why, in every harness (#11182)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/934b40a85cc6b061eb0cdcc077b7280404397a60"
         }
       ],
       "key": "stream"
