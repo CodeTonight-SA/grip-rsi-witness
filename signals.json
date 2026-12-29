@@ -4,6 +4,11 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "The fan-out gate counts by harness and session, and logs a model no family lists (#11200)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/4663c1663b08186795820f315caffc98fef923db"
+        },
+        {
+          "kind": "shipped",
           "tldr": "Two gate tests no longer depend on the branch that is checked out (#11199)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/a3ec3e41497e7750df6fe2f98183c908395c2d08"
         },
@@ -36,11 +41,6 @@
           "kind": "shipped",
           "tldr": "The git gates read the words of a command as the shell makes them (#11187)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/11c8e8ab0134665f443714ecd21a94ff467faf90"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "The Bash gates read a command between quoted strings, on a continued line and after a comm",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/55992319aa662c9166c19a3d7ebc68ad9d31f654"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "60 changes / 7 days",
+      "value": "61 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
