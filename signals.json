@@ -4,6 +4,16 @@
       "items": [
         {
           "kind": "shipped",
+          "tldr": "feat(brainstorm): add fleet ideation and council convergence (#10952)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/890cbec6cd9b83d1477618d8537d68e34e310924"
+        },
+        {
+          "kind": "shipped",
+          "tldr": "feat(decision-mode): add mechanical council gate (#10928)",
+          "url": "https://github.com/CodeTonight-SA/GRIP/commit/f44bd61c75133af05408f71ff851923dd4a59933"
+        },
+        {
+          "kind": "shipped",
           "tldr": "The guard judges the standing instructions of a subagent that Antigravity CLI defines (#11",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/1b8f4703803fb8ae88da7768d333483151d02400"
         },
@@ -31,16 +41,6 @@
           "kind": "shipped",
           "tldr": "The gates read a command that is handed to another shell (#11189)",
           "url": "https://github.com/CodeTonight-SA/GRIP/commit/087c6173235971f4f6d6db2707126caf66f00a78"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "The destructive-git gate reads a command by its words, and a comment ends them (#11193)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/05b4df3df0b8882dff8e1b2c729f46568fb8c889"
-        },
-        {
-          "kind": "shipped",
-          "tldr": "The push gate judges every push that a command names (#11188)",
-          "url": "https://github.com/CodeTonight-SA/GRIP/commit/d9dfbc49c2586186a90ed3a6bed12cd2cc434c6b"
         }
       ],
       "key": "stream"
@@ -56,7 +56,7 @@
       "caption": "commits merged to main in the last week, not counting the bot's automatic changelog entries",
       "key": "velocity",
       "label": "Shipping velocity",
-      "value": "54 changes / 7 days",
+      "value": "56 changes / 7 days",
       "verify": "git log --oneline --since='7 days ago' origin/main | grep -vc 'chore(changelog): update for PR'"
     },
     {
